@@ -20,7 +20,7 @@ PRICING = {"PAY_PER_EVENT": "pay per event", "PAY_PER_RESULT": "pay per result",
 PRICING_ES = {"pay per event": "por evento", "pay per result": "por resultado", "monthly rental": "alquiler mensual", "free": "gratis",
               "platform usage": "uso de plataforma"}
 FAMILY = [
-    ("ai-agent-tools", "https://github.com/fluyeporlaweb/ai-agent-tools", "302 open source AI agents, agent skills and MCP servers", "302 agentes de IA open source, skills y servidores MCP"),
+    ("ai-agent-tools", "https://github.com/fluyeporlaweb/ai-agent-tools", "303 open source AI agents, agent skills and MCP servers", "303 agentes de IA open source, skills y servidores MCP"),
     ("gh500index", "https://github.com/fluyeporlaweb/gh500index", "The 500 most starred GitHub repositories, ranked daily", "Los 500 repos con más estrellas de GitHub, cada día"),
     ("awesome-design-stack", "https://github.com/fluyeporlaweb/awesome-design-stack", "Web design resources and AI design tools", "Recursos de diseño web y herramientas de diseño con IA"),
     ("awesome-webs-utiles", "https://github.com/fluyeporlaweb/awesome-webs-utiles", "Free websites that run in the browser (Spanish)", "Webs útiles y gratis que funcionan en el navegador"),

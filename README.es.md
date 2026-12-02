@@ -558,7 +558,7 @@ Depende de los datos, de los términos de cada web y de tu país. Saca solo dato
 
 | Repo | Qué es |
 |---|---|
-| [ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools) | 302 agentes de IA open source, skills y servidores MCP |
+| [ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools) | 303 agentes de IA open source, skills y servidores MCP |
 | [gh500index](https://github.com/fluyeporlaweb/gh500index) | Los 500 repos con más estrellas de GitHub, cada día |
 | [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack) | Recursos de diseño web y herramientas de diseño con IA |
 | [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) | Webs útiles y gratis que funcionan en el navegador |
