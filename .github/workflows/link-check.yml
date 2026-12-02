@@ -55,6 +55,7 @@ jobs:
             --exclude "img.shields.io"
             --exclude "github.com/.*/stargazers"
             --exclude "github.com/fluyeporlaweb/ai-agent-tools"
+            --exclude "github.com/fluyeporlaweb/apify-marketing-actors"
             --exclude "apify\.com/[^/]+/[^/?]+"
             './README.md'
             './README.es.md'
