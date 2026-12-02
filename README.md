@@ -582,7 +582,7 @@ Scrape only public data, respect the terms of the sites you collect from and the
 
 | Repo | What it is |
 |---|---|
-| [ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools) | 302 open source AI agents, agent skills and MCP servers |
+| [ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools) | 303 open source AI agents, agent skills and MCP servers |
 | [gh500index](https://github.com/fluyeporlaweb/gh500index) | The 500 most starred GitHub repositories, ranked daily |
 | [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack) | Web design resources and AI design tools |
 | [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) | Free websites that run in the browser (Spanish) |
