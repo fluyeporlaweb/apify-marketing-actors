@@ -1,0 +1,2297 @@
+{
+ "groups": [
+  "Instagram scrapers",
+  "TikTok scrapers",
+  "YouTube scrapers",
+  "LinkedIn scrapers",
+  "X (Twitter) scrapers",
+  "Facebook scrapers",
+  "Threads, Pinterest, Telegram and other networks",
+  "Reddit, forums and communities",
+  "Ad libraries and competitor ads",
+  "Reviews and reputation",
+  "Google Maps and local businesses",
+  "Leads, emails and contact enrichment",
+  "SEO, SERP and keywords",
+  "AI search and AEO monitoring",
+  "Trends, hashtags and social listening",
+  "E-commerce, products and prices",
+  "Content, news and web crawling"
+ ],
+ "groups_es": {
+  "Instagram scrapers": "Scrapers de Instagram",
+  "TikTok scrapers": "Scrapers de TikTok",
+  "YouTube scrapers": "Scrapers de YouTube",
+  "LinkedIn scrapers": "Scrapers de LinkedIn",
+  "X (Twitter) scrapers": "Scrapers de X (Twitter)",
+  "Facebook scrapers": "Scrapers de Facebook",
+  "Threads, Pinterest, Telegram and other networks": "Threads, Pinterest, Telegram y otras redes",
+  "Reddit, forums and communities": "Reddit, foros y comunidades",
+  "Ad libraries and competitor ads": "Bibliotecas de anuncios y anuncios de la competencia",
+  "Reviews and reputation": "Reseñas y reputación",
+  "Google Maps and local businesses": "Google Maps y negocios locales",
+  "Leads, emails and contact enrichment": "Leads, correos y enriquecimiento de contactos",
+  "SEO, SERP and keywords": "SEO, SERP y palabras clave",
+  "AI search and AEO monitoring": "Búsqueda con IA y monitorización AEO",
+  "Trends, hashtags and social listening": "Tendencias, hashtags y escucha social",
+  "E-commerce, products and prices": "E-commerce, productos y precios",
+  "Content, news and web crawling": "Contenido, noticias y rastreo web"
+ },
+ "jobs": [
+  {
+   "job": "Spy on competitor ads",
+   "actors": [
+    "apify/facebook-ads-scraper",
+    "jmlp/meta-ad-library-scraper",
+    "lexis-solutions/tiktok-ads-scraper"
+   ],
+   "job_es": "Espiar los anuncios de la competencia"
+  },
+  {
+   "job": "Build a local business lead list",
+   "actors": [
+    "compass/crawler-google-places",
+    "lukaskrivka/google-maps-with-contact-details",
+    "michael.g/email-verifier-validator"
+   ],
+   "job_es": "Montar una lista de leads de negocios locales"
+  },
+  {
+   "job": "Find B2B contacts on LinkedIn",
+   "actors": [
+    "harvestapi/linkedin-profile-search",
+    "harvestapi/linkedin-profile-scraper",
+    "harvestapi/linkedin-company"
+   ],
+   "job_es": "Encontrar contactos B2B en LinkedIn"
+  },
+  {
+   "job": "Listen to what people say about a brand",
+   "actors": [
+    "harshmaur/reddit-scraper-pro",
+    "apify/instagram-tagged-scraper",
+    "streamers/youtube-comments-scraper"
+   ],
+   "job_es": "Escuchar lo que se dice de una marca"
+  },
+  {
+   "job": "Follow a trend",
+   "actors": [
+    "clockworks/tiktok-hashtag-scraper",
+    "apify/google-trends-scraper",
+    "apify/instagram-scraper"
+   ],
+   "job_es": "Seguir una tendencia"
+  },
+  {
+   "job": "Check if AI search cites you",
+   "actors": [
+    "apify/chatgpt-search-scraper",
+    "apify/google-search-scraper",
+    "apify/website-content-crawler"
+   ],
+   "job_es": "Ver si la búsqueda con IA te cita"
+  },
+  {
+   "job": "Collect reviews of a product or a place",
+   "job_es": "Recoger reseñas de un producto o un local",
+   "actors": [
+    "compass/Google-Maps-Reviews-Scraper",
+    "memo23/trustpilot-scraper-ppe"
+   ]
+  },
+  {
+   "job": "Track competitor prices",
+   "job_es": "Vigilar precios de la competencia",
+   "actors": [
+    "apify/e-commerce-scraping-tool"
+   ]
+  }
+ ],
+ "actors": [
+  {
+   "group": "Instagram scrapers",
+   "id": "apify/instagram-scraper",
+   "note": "Posts, reels, profiles, places, hashtags and comments from Instagram URLs or searches.",
+   "note_es": "Publicaciones, reels, perfiles, lugares, hashtags y comentarios de Instagram a partir de URLs o búsquedas."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apify/instagram-profile-scraper",
+   "note": "Profile data (bio, followers, post counts) and recent posts for a list of accounts.",
+   "note_es": "Datos de perfil (bio, seguidores, número de publicaciones) y últimas publicaciones para una lista de cuentas."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apify/instagram-reel-scraper",
+   "note": "Reels and their metrics for one or more accounts, to see which formats perform.",
+   "note_es": "Reels y sus métricas de una o varias cuentas, para ver qué formatos funcionan mejor."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apify/instagram-tagged-scraper",
+   "note": "Posts where an account is tagged or mentioned: find who talks about a brand or creator.",
+   "note_es": "Publicaciones en las que una cuenta está etiquetada o mencionada: averigua quién habla de una marca o creador."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apify/instagram-post-scraper",
+   "note": "Scrape Instagram posts.",
+   "note_es": "Extracción de datos de publicaciones de Instagram."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apify/instagram-comment-scraper",
+   "note": "Scrape Instagram comments from posts or reels.",
+   "note_es": "Extrae comentarios de publicaciones o reels de Instagram."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apify/instagram-search-scraper",
+   "note": "Scrape Instagram search results: places, businesses, locations, users, popular reels, and hashtags.",
+   "note_es": "Resultados de búsqueda de Instagram: lugares, negocios, ubicaciones, usuarios, reels populares y hashtags."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "scraping_solutions/instagram-scraper-followers-following-no-cookies",
+   "note": "Download Instagram followers or following from any public account.",
+   "note_es": "Descarga los seguidores o los seguidos de cualquier cuenta pública de Instagram."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apidojo/instagram-scraper",
+   "note": "Instagram scraper for posts and reels from profiles, hashtags, locations, audio, tagged and search URLs or keywords at $0.50 per 1,000 posts.",
+   "note_es": "Extrae publicaciones y reels de Instagram desde perfiles, hashtags, ubicaciones, audio, etiquetados y búsquedas, a $0,50 por 1.000 publicaciones."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apidojo/instagram-scraper-api",
+   "note": "Instagram Scraper API - extract posts, reels, profiles, hashtags, locations & audio FASTat 100-200 posts/sec.",
+   "note_es": "API de scraping de Instagram para extraer publicaciones, reels, perfiles, hashtags, ubicaciones y audio, a razón de 100-200 publicaciones por segundo."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "datavoyantlab/advanced-instagram-stories-scraper",
+   "note": "Scrape public Instagram stories by profiles with media URLs, timestamps & metadata.",
+   "note_es": "Historias públicas de Instagram por perfil, con URLs de medios, marcas de tiempo y metadatos."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apify/instagram-followers-following-scraper",
+   "note": "Scrape Instagram followers' names.",
+   "note_es": "Extrae los nombres de los seguidores de una cuenta de Instagram."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "data-slayer/instagram-post-details",
+   "note": "Get full details from any Instagram post or Reel by URL no login.",
+   "note_es": "Detalles completos de cualquier publicación o reel de Instagram a partir de su URL, sin iniciar sesión."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apidojo/instagram-comments-scraper-api",
+   "note": "Instagram comments scraper API for public posts, reels and videos.",
+   "note_es": "API de scraping de comentarios de Instagram para publicaciones, reels y vídeos públicos."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "afanasenko/instagram-related-profiles-scraper",
+   "note": "Instagram related profiles scraper suggested accounts, similar profiles, lookalike and competitor accounts, niche discovery.",
+   "note_es": "Perfiles relacionados de Instagram: cuentas sugeridas y similares, competidores y descubrimiento de nichos."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apify/instagram-followers-count-scraper",
+   "note": "Scrape the number of followers & follows from any Instagram profile.",
+   "note_es": "Número de seguidores y de seguidos de cualquier perfil de Instagram."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "devil_port369-owner/instagram-email-phone-scraper-pay-per-result",
+   "note": "Scrape Instagram email, phone number, bio, and business data from any public profile no login or cookies needed.",
+   "note_es": "Extrae emails, teléfonos, bio y datos de negocio de cualquier perfil público de Instagram, sin iniciar sesión ni usar cookies."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "gordian/instagram-story-scraper",
+   "note": "Permanently save Instagram Stories before they vanish: Scrape high-quality media and extract captions with AI in seconds.",
+   "note_es": "Guarda las historias de Instagram antes de que desaparezcan: descarga los medios y extrae los subtítulos con IA en segundos."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "instagram-scraper/fast-instagram-post-scraper",
+   "note": "Instagram Post Scraper.",
+   "note_es": "Scraper de publicaciones de Instagram."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "louisdeconinck/instagram-comments-scraper",
+   "note": "Scrape all comments from any Instagram post in seconds.",
+   "note_es": "Extrae todos los comentarios de cualquier publicación de Instagram en segundos."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "scrapesmith/instagram-comments-scraper",
+   "note": "Instagram Comments Scraper Extract comments, usernames, likes, replies & timestamps from any public post or reel.",
+   "note_es": "Extrae comentarios, nombres de usuario, me gusta, respuestas y fechas de cualquier publicación o reel público de Instagram."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "coderx/instagram-followers-following-scraper-no-cookies-login",
+   "note": "Scrape followers and following lists from any public Instagram account no login required.",
+   "note_es": "Extrae las listas de seguidores y seguidos de cualquier cuenta pública de Instagram, sin iniciar sesión."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "instagram-scraper/instagram-profile-reels-scraper",
+   "note": "This Actor scrapes public Instagram Reels from profile pages (the Reels tab).",
+   "note_es": "Este Actor extrae los reels públicos de Instagram desde la pestaña Reels de las páginas de perfil."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apidojo/instagram-user-scraper",
+   "note": "Extract Instagram profiles, followers, following lists, and public emails by username, URL, or ID.",
+   "note_es": "Extrae perfiles de Instagram, listas de seguidores y seguidos, y correos públicos por nombre de usuario, URL o ID."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "hpix/ig-reels-scraper",
+   "note": "Scrape Instagram Reels, Profiles and Posts efficiently and reliably.",
+   "note_es": "Extrae reels, perfiles y publicaciones de Instagram de forma eficiente y fiable."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "patient_discovery/instagram-search-reels",
+   "note": "The Instagram Reels Keyword Scraper is a no cookie data extraction tool.",
+   "note_es": "Extracción de reels de Instagram por palabra clave, sin cookies."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "louisdeconinck/instagram-following-scraper",
+   "note": "Instantly scrape who any Instagram user follows no login needed.",
+   "note_es": "Descubre al instante a quién sigue cualquier usuario de Instagram, sin iniciar sesión."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "coderx/instagram-profile-scraper-bio-posts",
+   "note": "Instagram Profile Insights Scraper is a lightweight tool that collects detailed public data from a list of Instagram usernames.",
+   "note_es": "Herramienta ligera que recopila datos públicos detallados de una lista de nombres de usuario de Instagram."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apple_yang/instagram-transcripts-scraper",
+   "note": "Instagram Reels Transcript API for converting video audio into structured text using AI.",
+   "note_es": "Transcripción de reels de Instagram: convierte el audio de los vídeos en texto estructurado con IA."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "invideoiq/video-transcriber",
+   "note": "Retrieves transcripts from online videos on multiple platforms (YouTube, Instagram, X, TikTok, etc..) using speech-to-text models.",
+   "note_es": "Obtiene transcripciones de vídeos en línea de varias plataformas (YouTube, Instagram, X, TikTok, etc.) mediante modelos de voz a texto."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "data-slayer/instagram-search-reels",
+   "note": "Search Instagram Reels by keyword and discover trending content no login, no cookies.",
+   "note_es": "Busca reels de Instagram por palabra clave y descubre contenido en tendencia, sin iniciar sesión ni usar cookies."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "steadyfetch/instagram-reel-transcript-scraper",
+   "note": "Instagram reel transcripts: reels to text, Instagram video to text.",
+   "note_es": "Transcripciones de reels de Instagram: convierte los vídeos de Instagram en texto."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "sones/instagram-posts-scraper-lowcost",
+   "note": "Instagram scraper for posts and Reels of any public profile, no login.",
+   "note_es": "Extrae publicaciones y reels de cualquier perfil público de Instagram, sin iniciar sesión."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "scraping_solutions/instagram-hashtag-scraper-pro-no-cookies",
+   "note": "Extract public Instagram posts and Reels from one or more hashtags without login or cookies.",
+   "note_es": "Extrae publicaciones y reels públicos de Instagram de uno o varios hashtags, sin iniciar sesión ni usar cookies."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "scraping_solutions/instagram-boolean-search-scraper-posts-reels",
+   "note": "Search Instagram posts and Reels with Boolean queries using AND, OR, NOT, phrases, keywords, and hashtags.",
+   "note_es": "Busca publicaciones y reels de Instagram con consultas booleanas usando AND, OR, NOT, frases, palabras clave y hashtags."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "scrapesmith/instagram-hashtag-scraper",
+   "note": "Instagram Hashtag Scraper Extract posts & reels from any public hashtag.",
+   "note_es": "Extrae publicaciones y reels de cualquier hashtag público de Instagram."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "memo23/instagram-reels-search-scraper",
+   "note": "Instagram Reels search with Boolean queries (AND, OR, NOT) plus date and engagement filters.",
+   "note_es": "Búsqueda de reels de Instagram con consultas booleanas (AND, OR, NOT) y filtros por fecha e interacciones."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "thenetaji/instagram-followers-followings-scraper",
+   "note": "Scrape both followers and followings of Instagram users in a single run",
+   "note_es": "Extrae los seguidores y los seguidos de usuarios de Instagram en una sola ejecución."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "afanasenko/instagram-reel-script-extractor",
+   "note": "Instagram reels scraper with transcripts spoken words plus on-screen text (OCR), each reel's hook, beats and call to action.",
+   "note_es": "Extrae reels de Instagram con transcripciones (voz en off y texto en pantalla), el gancho, los momentos clave y la llamada a la acción."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "apify/instagram-hashtag-analytics-scraper",
+   "note": "Extract detailed Instagram hashtag metrics fast.",
+   "note_es": "Extrae métricas detalladas de hashtags de Instagram de forma rápida."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "memo23/apify-instagram-comments-scraper",
+   "note": "Instagram Comments Scraper for posts and reels, no login or cookies, $0.80 per 1,000 comments.",
+   "note_es": "Comentarios de publicaciones y reels de Instagram, sin iniciar sesión ni usar cookies, a $0,80 por 1.000 comentarios."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "khadinakbar/instagram-highlights-scraper",
+   "note": "Scrape Instagram story highlights from any public profile or highlight ID.",
+   "note_es": "Extrae las historias destacadas de Instagram de cualquier perfil público o a partir de un ID de destacados."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "tubetext/instagram-reels-transcript",
+   "note": "Turn public Instagram Reels into a content research library.",
+   "note_es": "Convierte los reels públicos de Instagram en una biblioteca de investigación de contenidos."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "lance_api/instagram-stories-scraper-api",
+   "note": "Scrape active Instagram Stories from public profiles.",
+   "note_es": "Extrae las historias activas de Instagram de perfiles públicos."
+  },
+  {
+   "group": "Instagram scrapers",
+   "id": "supreme_coder/instagram-comments-scraper",
+   "note": "Scrape comments from instagram posts including replies.",
+   "note_es": "Extrae comentarios de publicaciones de Instagram, incluidas sus respuestas."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "clockworks/tiktok-scraper",
+   "note": "Videos, profiles, hashtags and sounds from TikTok, with engagement metrics.",
+   "note_es": "Vídeos, perfiles, hashtags y sonidos de TikTok, con métricas de interacción."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "clockworks/tiktok-hashtag-scraper",
+   "note": "Videos under a TikTok hashtag, to follow a trend or a campaign.",
+   "note_es": "Vídeos de un hashtag de TikTok, para seguir una tendencia o una campaña."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "clockworks/tiktok-comments-scraper",
+   "note": "Extract TikTok comments.",
+   "note_es": "Extrae comentarios de TikTok."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "clockworks/tiktok-profile-scraper",
+   "note": "Extract data from TikTok profiles and videos they post.",
+   "note_es": "Extrae datos de perfiles de TikTok y de los vídeos que publican."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "clockworks/free-tiktok-scraper",
+   "note": "Extract data about videos, users, and channels based on hashtags or scrape full user profiles including posts, total likes, name, nickname, numbers of…",
+   "note_es": "Extrae datos de vídeos, usuarios y canales por hashtag, o perfiles de usuario completos con sus publicaciones, likes totales, nombre, apodo y más."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "apidojo/tiktok-scraper",
+   "note": "TikTok scraper for videos, profiles, hashtags, music and locations at $0.30 per 1,000 posts.",
+   "note_es": "Extrae vídeos, perfiles, hashtags, música y ubicaciones de TikTok a $0,30 por 1.000 publicaciones."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "apidojo/tiktok-profile-scraper",
+   "note": "TikTok profile scraper for user profiles and their videos at $0.30 per 1,000 posts.",
+   "note_es": "Datos de perfiles de TikTok y sus vídeos, a $0,30 por 1.000 publicaciones."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "clockworks/tiktok-video-scraper",
+   "note": "Scrape TikTok video metadata and details from any TikTok URL: views, likes, comments, shares, saves, captions, hashtags, music, upload date, and creator info.",
+   "note_es": "Metadatos de cualquier vídeo de TikTok: visualizaciones, likes, comentarios, compartidos, subtítulos, hashtags, música, fecha y datos del creador."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "apidojo/tiktok-comments-scraper",
+   "note": "TikTok comments scraper at $0.30 per 1,000 comments.",
+   "note_es": "Comentarios de TikTok a $0,30 por 1.000 comentarios."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "apidojo/tiktok-scraper-api",
+   "note": "TikTok Scraper API - fast TikTok data extraction for videos, profiles, hashtags, music, locations and search.",
+   "note_es": "API de scraping de TikTok para extraer rápidamente vídeos, perfiles, hashtags, música, ubicaciones y búsquedas."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "clockworks/tiktok-user-search-scraper",
+   "note": "Extract data about users based on TikTok user search.",
+   "note_es": "Extrae datos de usuarios a partir de la búsqueda de usuarios de TikTok."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "clockworks/tiktok-followers-scraper",
+   "note": "Scrape TikTok followers and following profiles from any account.",
+   "note_es": "Extrae los perfiles de seguidores y seguidos de cualquier cuenta de TikTok."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "lemur/tiktok-shop-creators",
+   "note": "TikTok Shop Creators - Gain powerful insights into TikTok Shop creators their performance (GMV, units sold, engagement), audience, and content trends all in…",
+   "note_es": "Datos de creadores de TikTok Shop: rendimiento (GMV, unidades vendidas, interacción), audiencia y tendencias de contenido."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "scrapeforge/tiktok-posts",
+   "note": "Scrape TikTok posts, video metadata, and engagement data from profiles, hashtags, or keyword searches.",
+   "note_es": "Publicaciones de TikTok con metadatos y datos de interacción desde perfiles, hashtags o búsquedas por palabra clave."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "clockworks/tiktok-sound-scraper",
+   "note": "Scrape TikTok videos with a chosen sound.",
+   "note_es": "Extrae los vídeos de TikTok que usan un sonido determinado."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "novi/advanced-search-tiktok-api",
+   "note": "TikTok Search Scraper - Explore, discover, and analyze TikTok content with ease.",
+   "note_es": "Búsqueda en TikTok para explorar, descubrir y analizar su contenido."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "xmolodtsov/tiktok-search-scraper",
+   "note": "Scrape TikTok search results by keyword or hashtag and discover creators.",
+   "note_es": "Busca en TikTok por palabra clave o hashtag y descubre creadores."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "data_xplorer/tiktok-trends",
+   "note": "BEST TIKTOK TRENDS SCRAPER, Scrape TikTok trending hashtags, viral videos, and top creators from Creative Center.",
+   "note_es": "Extrae del Creative Center los hashtags en tendencia de TikTok, los vídeos virales y los creadores destacados."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "unseenuser/TikTok-Shop-Scraper",
+   "note": "Extract TikTok Shop product data, reviews, shop catalogs and creator affiliate showcases at scale.",
+   "note_es": "Extrae a escala datos de productos de TikTok Shop, reseñas, catálogos de tiendas y escaparates de afiliados de creadores."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "epctex/tiktok-video-downloader",
+   "note": "TikTok video downloader at $3 per 1,000 videos, or $0.003 each.",
+   "note_es": "Descarga de vídeos de TikTok a $3 por 1.000 vídeos, es decir, $0,003 por vídeo."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "clockworks/tiktok-transcript-extractor",
+   "note": "Get TikTok transcripts and subtitles from any TikTok video.",
+   "note_es": "Obtiene transcripciones y subtítulos de cualquier vídeo de TikTok."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "clockworks/tiktok-explore-scraper",
+   "note": "Extract data from TikTok explore categories including post, author, video, and music data.",
+   "note_es": "Extrae datos de las categorías de TikTok Explore: publicaciones, autores, vídeo y música."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "sian.agency/best-tiktok-ai-transcript-extractor",
+   "note": "TikTok transcript and metadata extractor.",
+   "note_es": "Extracción de transcripciones y metadatos de TikTok."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "lergassy/tiktok-shop-top-products-scraper",
+   "note": "Find TikTok Shop best-sellers, fastest-growing products and top affiliate commissions: revenue (GMV), units sold, growth, video/live/shop-window split for…",
+   "note_es": "Encuentra los productos más vendidos y de mayor crecimiento en TikTok Shop: GMV, unidades vendidas, crecimiento y desglose por vídeo, directo y escaparate."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "abe/tiktok-profile-scraper",
+   "note": "Scrapes basic profile info for a TikTok page for a given username(s), both private & public.",
+   "note_es": "Información básica de un perfil de TikTok para uno o varios nombres de usuario, tanto privados como públicos."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "scrape-creators/best-tiktok-video-scraper",
+   "note": "Extract data from chosen tiktoks.",
+   "note_es": "Extrae datos de los vídeos de TikTok que elijas."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "api-ninja/tiktok-video-downloader",
+   "note": "High-speed bulk TikTok Video Downloader.",
+   "note_es": "Descarga de vídeos de TikTok en bloque y a alta velocidad."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "deepmine/tiktok-search-api",
+   "note": "TikTok search API and TikTok scraper: search TikTok videos by keyword and export TikTok videos data with views, likes, comments, shares, caption, hashtags…",
+   "note_es": "Busca vídeos de TikTok por palabra clave y exporta sus datos: visualizaciones, likes, comentarios, compartidos, subtítulos, hashtags y más."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "apple_yang/tiktok-transcripts-scraper",
+   "note": "Turn any TikTok video, @username or profile link into a clean transcript.",
+   "note_es": "Convierte cualquier vídeo, @usuario o enlace de perfil de TikTok en una transcripción limpia."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "pratikdani/tiktok-shop-scraper",
+   "note": "This actor automates TikTok Shop data extraction, gathering product details, pricing, sales, and competitor insights.",
+   "note_es": "Automatiza la extracción de datos de TikTok Shop: detalles de productos, precios, ventas y datos de competidores."
+  },
+  {
+   "group": "TikTok scrapers",
+   "id": "k1ra/social-media-followers-scraper",
+   "note": "Social media profile scraper follower counts, subscriber counts & post counts in bulk from Instagram, TikTok, YouTube, Twitter/X, LinkedIn, Facebook…",
+   "note_es": "Conteo de seguidores, suscriptores y publicaciones de perfiles en Instagram, TikTok, YouTube, X, LinkedIn, Facebook y más, de forma masiva."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "streamers/youtube-scraper",
+   "note": "Videos, channels, playlists and search results from YouTube, with stats.",
+   "note_es": "Vídeos, canales, listas de reproducción y resultados de búsqueda de YouTube, con sus estadísticas."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "streamers/youtube-comments-scraper",
+   "note": "Comments and replies of YouTube videos, for audience and sentiment research.",
+   "note_es": "Comentarios y respuestas de vídeos de YouTube, para investigar público y opiniones."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "streamers/youtube-video-downloader",
+   "note": "Download YouTube videos in bulk and convert them to MP4, MP3, AVI, and other formats.",
+   "note_es": "Descarga vídeos de YouTube en bloque y los convierte a MP4, MP3, AVI y otros formatos."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "dataovercoffee/Youtube-Channel-Business-Email-Scraper",
+   "note": "Extract real YouTube channel emails at scale with logged-in accounts & CAPTCHA solving No BS, Real Emails",
+   "note_es": "Extrae emails de canales de YouTube a escala, usando cuentas con sesión iniciada y resolución de CAPTCHA."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "streamers/youtube-channel-scraper",
+   "note": "This alternative YouTube Data API has no limits or quotas.",
+   "note_es": "Esta alternativa a la API de YouTube Data no tiene límites ni cuotas."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "streamers/youtube-shorts-scraper",
+   "note": "Extract YouTube Shorts data from one or multiple YouTube channels.",
+   "note_es": "Extrae datos de YouTube Shorts de uno o varios canales de YouTube."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "pintostudio/youtube-transcript-scraper",
+   "note": "Looking for a reliable way to extract transcripts from YouTube videos?",
+   "note_es": "Extrae transcripciones de vídeos de YouTube de forma fiable."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "johnvc/YoutubeTranscripts",
+   "note": "Scrape YouTube transcripts, subtitles, and captions in bulk, the cheapest pay-per-video YouTube transcript API on Apify.",
+   "note_es": "Transcripciones, subtítulos y leyendas de YouTube en bloque, con pago por vídeo, de las API de transcripción más baratas de Apify."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "marielise.dev/youtube-video-downloader",
+   "note": "Download YouTube videos and Shorts directly to your device in MP4 or MP3 format.",
+   "note_es": "Descarga vídeos y Shorts de YouTube directamente a tu dispositivo en formato MP4 o MP3."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "exporter24/youtube-email-bulk-scraper",
+   "note": "Find publicly listed contact emails for multiple YouTube creator profiles in one run.",
+   "note_es": "Encuentra los emails de contacto públicos de varios perfiles de creadores de YouTube en una sola ejecución."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "johnvc/youtube-download-api",
+   "note": "Download YouTube videos and audio by API.",
+   "note_es": "Descarga de vídeo y audio de YouTube por API."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "lurkapi/youtube-channel-email-scraper",
+   "note": "Extract business emails, contact info, and social media links from YouTube channel About pages.",
+   "note_es": "Extrae emails de negocio, datos de contacto y enlaces a redes sociales de las páginas Acerca de de los canales de YouTube."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "apidojo/youtube-comments-scraper",
+   "note": "YouTube comments scraper API for videos and Shorts at $0.50 per 1,000 comments.",
+   "note_es": "Comentarios de vídeos y Shorts de YouTube a $0,50 por 1.000 comentarios."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "supreme_coder/youtube-transcript-scraper",
+   "note": "Scrape youtube videos and transcripts in bulk from channels, youtube search, playlists, etc.",
+   "note_es": "Extrae vídeos y transcripciones de YouTube en bloque desde canales, búsquedas, listas de reproducción y más."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "topaz_sharingan/Youtube-Transcript-Scraper",
+   "note": "Are you in search of a robust solution for extracting transcripts from YouTube videos?",
+   "note_es": "Extracción robusta de transcripciones de vídeos de YouTube."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "codepoetry/youtube-transcript-ai-scraper",
+   "note": "Extract YouTube transcripts at scale without burning through your budget.",
+   "note_es": "Extrae transcripciones de YouTube a escala con un bajo coste."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "api-ninja/youtube-search-scraper",
+   "note": "Extract structured YouTube search results with advanced filtering.",
+   "note_es": "Extrae resultados de búsqueda de YouTube estructurados, con filtrado avanzado."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "grow_media/youtube-channel-video-scraper",
+   "note": "Extract videos from any YouTube channel using handle or ID.",
+   "note_es": "Extrae vídeos de cualquier canal de YouTube a partir de su @usuario o de su ID."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "karamelo/youtube-transcripts",
+   "note": "Extract 1 transcript or 1000s of YouTube transcripts fast.",
+   "note_es": "Extrae una transcripción o miles de transcripciones de YouTube rápidamente."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "api-ninja/youtube-video-downloader",
+   "note": "Download YouTube 4K videos & HQ audio (MP3/FLAC) with persistent storage.",
+   "note_es": "Descarga vídeos de YouTube en 4K y audio de alta calidad (MP3 y FLAC), con almacenamiento persistente."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "apidojo/youtube-channel-information-scraper",
+   "note": "YouTube channel scraper API for channel profiles from keywords, URLs and @handles at $0.50 per 1,000 channels.",
+   "note_es": "Datos de canales de YouTube a partir de palabras clave, URLs y @usuarios, a $0,50 por 1.000 canales."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "utils/youtube-link",
+   "note": "Extract audio from YouTube videos, Shorts and Music as M4A/AAC or WebM/Opus - no login, no cookies, no API key.",
+   "note_es": "Extrae el audio de vídeos, Shorts y música de YouTube como M4A/AAC o WebM/Opus, sin iniciar sesión, sin cookies y sin clave de API."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "grow_media/youtube-search-api",
+   "note": "Search YouTube videos, channels, and playlists using the YouTube Data API.",
+   "note_es": "Busca vídeos, canales y listas de reproducción de YouTube usando la API de YouTube Data."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "delicious_zebu/youtube-video-scraper-by-keyword",
+   "note": "Scrape YouTube search results for any keyword in the same order as on YouTube: videos or Shorts with exact views, likes, publish date, duration, tags and…",
+   "note_es": "Búsqueda de YouTube en el mismo orden que en la web: vídeos o Shorts con visualizaciones, likes, fecha, duración y etiquetas."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "epctex/traffic-generator",
+   "note": "Maximize your website's performance and visibility with our Traffic Generator.",
+   "note_es": "Generador de tráfico para aumentar el rendimiento y la visibilidad de tu sitio web."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "grow_media/youtube-channel-scraper",
+   "note": "Extract comprehensive data from YouTube channels including video stats, channel details, and engagement metrics.",
+   "note_es": "Datos completos de canales de YouTube: estadísticas de vídeos, detalles del canal y métricas de interacción."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "utils/youtube-video-downloader",
+   "note": "Download YouTube videos in multiple resolutions (up to 4K) and formats.",
+   "note_es": "Descarga vídeos de YouTube en varias resoluciones (hasta 4K) y formatos."
+  },
+  {
+   "group": "YouTube scrapers",
+   "id": "thenetaji/youtube-video-downloader",
+   "note": "Rebuilt YouTube downloader for normalized direct CDN formats or saved playable files.",
+   "note_es": "Descargador de YouTube renovado: entrega formatos directos del CDN normalizados o ficheros reproducibles guardados."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-profile-posts",
+   "note": "Public posts of LinkedIn profiles, no cookies or account needed.",
+   "note_es": "Publicaciones públicas de perfiles de LinkedIn, sin cookies ni cuenta."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-post-search",
+   "note": "Search LinkedIn posts by keyword to track topics and competitors, no cookies.",
+   "name": "LinkedIn Post Search Scraper",
+   "note_es": "Busca publicaciones de LinkedIn por palabra clave para seguir temas y competidores, sin cookies."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-profile-scraper",
+   "note": "Detailed public LinkedIn profiles in bulk (experience, education, skills), no cookies or account.",
+   "note_es": "Perfiles públicos de LinkedIn en bloque (experiencia, formación, habilidades), sin cookies ni cuenta."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-company",
+   "note": "LinkedIn company details (address, phone, website, employee count), no cookies or account.",
+   "note_es": "Detalles de empresas de LinkedIn (dirección, teléfono, web, número de empleados), sin cookies ni cuenta."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-profile-search",
+   "note": "Find LinkedIn profiles with filters (title, company, location) and get their details, no cookies.",
+   "note_es": "Encuentra perfiles de LinkedIn con filtros (cargo, empresa, ubicación) y obtiene sus detalles, sin cookies."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-company-employees",
+   "note": "Extract all LinkedIn Company employees with filters and detailed profile information, including complete work experience, and more.",
+   "note_es": "Extrae los empleados de una empresa de LinkedIn con filtros e información detallada de perfil, incluida la experiencia laboral completa."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-profile-posts",
+   "note": "Scrape LinkedIn posts data for a given LinkedIn profile including post content, reactions, comments count, and media attachments",
+   "note_es": "Publicaciones de un perfil de LinkedIn con su contenido, reacciones, número de comentarios y archivos adjuntos."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-post-reactions",
+   "note": "Extract reactions of LinkedIn posts or comments, such as likes, appreciations, etc.",
+   "note_es": "Extrae las reacciones de publicaciones o comentarios de LinkedIn, como me gusta y agradecimientos."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-company-posts",
+   "note": "Extract posts from LinkedIn companies including content, media, engagement, reactions, comments and more.",
+   "note_es": "Publicaciones de empresas de LinkedIn con contenido, medios, interacciones, reacciones, comentarios y más."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-batch-profile-posts-scraper",
+   "note": "Scrape in Batch LinkedIn posts from LinkedIn profiles including post content, reactions, comments count, and media attachments",
+   "note_es": "Extrae en bloque las publicaciones de varios perfiles de LinkedIn, con contenido, reacciones, número de comentarios y medios."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-profile-search-by-name",
+   "note": "Search for LinkedIn profiles by name with filters and extract detailed profile information, including work experience, education history, location and more.",
+   "note_es": "Busca perfiles de LinkedIn por nombre con filtros y extrae información detallada: experiencia laboral, formación, ubicación y más."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-profile-detail",
+   "note": "Scrape comprehensive LinkedIn profile data including work experience, education history, certifications, and location details.",
+   "note_es": "Datos completos de un perfil de LinkedIn: experiencia laboral, formación, certificaciones y ubicación."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-posts-search-scraper-no-cookies",
+   "note": "Scrape LinkedIn posts by keyword without login.",
+   "note_es": "Busca publicaciones de LinkedIn por palabra clave, sin iniciar sesión."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-post-comments",
+   "note": "Extract LinkedIn post comments or comment replies in bulk, as well as comment social activities such as the number of likes and reactions.",
+   "note_es": "Extrae en bloque comentarios y respuestas de publicaciones de LinkedIn, junto con sus me gusta y reacciones."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-company-posts",
+   "note": "Extract public posts and activity from companies including post content, reactions, comments count, and media attachments",
+   "note_es": "Publicaciones y actividad pública de empresas de LinkedIn: contenido, reacciones, número de comentarios y medios."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-profile-batch-scraper-no-cookies-required",
+   "note": "(no cookies need) Extract In Bulk comprehensive LinkedIn profile data including work experience, education history, certifications, and location details.",
+   "note_es": "Extrae en bloque datos completos de perfiles de LinkedIn (experiencia, formación, certificaciones y ubicación), sin cookies."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-company-search",
+   "note": "Search for LinkedIn companies with filters and extract detailed company information.",
+   "note_es": "Busca empresas de LinkedIn con filtros y extrae información detallada de cada una."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-profile-reactions",
+   "note": "Extract LinkedIn profile reactions, as well as full post data and social activities.",
+   "note_es": "Extrae las reacciones de un perfil de LinkedIn, junto con los datos completos de las publicaciones y su actividad social."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-post-reactions",
+   "note": "Scrape all reactions data for a given post",
+   "note_es": "Extrae todos los datos de reacciones de una publicación de LinkedIn."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "harvestapi/linkedin-profile-comments",
+   "note": "Extract LinkedIn profile comments, as well as comment social activities such as likes and reactions.",
+   "note_es": "Extrae los comentarios de un perfil de LinkedIn y su actividad social, como me gusta y reacciones."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "vulnv/linkedin-email-finder",
+   "note": "LinkedIn email finder: paste profile URLs, get business email addresses back.",
+   "note_es": "Buscador de emails de LinkedIn: facilita URLs de perfiles y obtén las direcciones de email de negocio."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-profile-full-sections-scraper",
+   "note": "Scrape complete LinkedIn profile data including work experience, education history, certifications, and location details.",
+   "note_es": "Datos completos de un perfil de LinkedIn: experiencia, formación, certificaciones y ubicación."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "curious_coder/linkedin-sales-navigator-search-scraper",
+   "note": "Scrape Linkedin sales navigator search results, lists, new results, profiles to extract social media urls, company website, positions",
+   "note_es": "Extrae resultados, listas y novedades de búsqueda de LinkedIn Sales Navigator con URLs sociales, web de la empresa y cargos."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-profile-comments",
+   "note": "Linkedin User comments scraper: Extract comments LinkedIn profiles and users including post content, reactions, stats, media attachments and more.",
+   "note_es": "Comentarios de perfiles y usuarios de LinkedIn: contenido, reacciones, estadísticas, archivos adjuntos y más."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-post-comments-replies-engagements-scraper-no-cookies",
+   "note": "Scrape in Batch all LinkedIn post related data including comments, stats, , reactions, replies and media attachments",
+   "note_es": "Extrae en bloque todos los datos de una publicación de LinkedIn: comentarios, estadísticas, reacciones, respuestas y archivos adjuntos."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "anchor/linkedin-profile-enrichment",
+   "note": "Extract LIVE LinkedIn profile data from LinkedIn URLs.",
+   "note_es": "Extrae datos de perfiles de LinkedIn en tiempo real a partir de las URLs de LinkedIn."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "scraping_solutions/linkedin-posts-engagers-likers-and-commenters-no-cookies",
+   "note": "Extract likers, commenters, and resharers from public LinkedIn posts.",
+   "note_es": "Extrae los usuarios que dan me gusta, comentan o recomparten publicaciones públicas de LinkedIn, sin cookies."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "olympus/b2b-leads-finder",
+   "note": "Extract premium leads from your favorite b2b platform Work & Personal Emails Phone",
+   "note_es": "Extrae leads B2B: emails de trabajo y personales, y teléfonos."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-post-detail",
+   "note": "Linkedin Posts Data Scraper: Extract detailed information from LinkedIn profiles including work experience, education history, and location details.",
+   "note_es": "Extrae información detallada de perfiles de LinkedIn: experiencia laboral, formación y ubicación."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "apimaestro/linkedin-profile-search-scraper",
+   "note": "Find and extract detailed LinkedIn profile data by name, location, and job title.",
+   "note_es": "Encuentra y extrae datos detallados de perfiles de LinkedIn por nombre, ubicación y cargo."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "atomus/linkedin-posts-scraper-pro",
+   "note": "Scrape every post from any LinkedIn profile or company page: post text, media, reactions, comments, shares, reposts, author details, and mentions.",
+   "note_es": "Extrae todas las publicaciones de cualquier perfil o página de empresa de LinkedIn: texto, medios, reacciones, comentarios, compartidos, autor y menciones."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "oday/mawsool-email-linkedin-lookup",
+   "note": "Reverse email lookup.",
+   "note_es": "Búsqueda inversa de email."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "parvenu/mobile-phone-enrichment",
+   "note": "Find the direct mobile phone number of any decision maker from their LinkedIn profile URL.",
+   "note_es": "Encuentra el número de móvil directo de un directivo a partir de la URL de su perfil de LinkedIn."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "atomus/linkedin-profile-scraper",
+   "note": "Scrape LinkedIn profiles into structured records: name, title, headline, summary, company, location, skills, education, and work history.",
+   "note_es": "Extrae perfiles de LinkedIn como registros estructurados: nombre, cargo, titular, resumen, empresa, ubicación, habilidades, formación y experiencia."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "data_pool/linkedin-post-scraper",
+   "note": "Crawl LinkedIn posts by keywords.",
+   "note_es": "Extrae publicaciones de LinkedIn por palabras clave."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "bestscrapers/linkedin-open-profile-status",
+   "note": "The **Linkedin Open Profile Status** is a powerful tool designed to accurately detect whether a profile's open status (i.e., can receive InMail) is true or…",
+   "note_es": "Detecta si un perfil de LinkedIn tiene el perfil abierto, es decir, si puede recibir InMail."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "unseenuser/LinkedIn-Profile",
+   "note": "Extract complete LinkedIn profile data - experience, education, skills, certifications, location, headline.",
+   "note_es": "Extrae datos completos de perfil de LinkedIn: experiencia, formación, habilidades, certificaciones, ubicación y titular."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "johnvc/linkedin-profile-api",
+   "note": "Collect public LinkedIn person profiles as clean, structured JSON.",
+   "note_es": "Recopila perfiles públicos de personas de LinkedIn como JSON limpio y estructurado."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "lergassy/linkedin-profile-scraper",
+   "note": "[$3/1K profiles] LinkedIn profiles without login or cookies: name, headline, current title and company, location, about, followers, connections, full…",
+   "note_es": "Perfiles de LinkedIn a $3 por 1.000, sin iniciar sesión ni usar cookies: nombre, titular, cargo y empresa actuales, ubicación, seguidores, conexiones y más."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "peakydev/leads-scraper-ppe",
+   "note": "- Cheap ways to Extract leads with verified Mobile Work & Personal Emails.",
+   "note_es": "Extrae leads a buen precio con emails de trabajo y personales verificados, y móviles."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "braveleads/leads-finder-linkedin-apollo-leads-generator",
+   "note": "--Maximum Result issue fixed---.",
+   "note_es": "Corregido el problema del número máximo de resultados."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "boneswill/leads-generator",
+   "note": "SPECIAL 2-WEEK PROMO Get premium leads for just $1 per 1k leads!",
+   "note_es": "Promo de 2 semanas: consigue leads premium por solo $1 por cada 1.000 leads."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "b2bsearch/company-employees",
+   "note": "LinkedIn company employees scraper by website domain: roster rows, full profiles, or profiles with a live email, phone and social links 25% or more below…",
+   "note_es": "Empleados de empresas de LinkedIn por dominio web: lista completa, perfiles completos o perfiles con email, teléfono y redes sociales activos."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "x_guru/linkedin-email-Scraper-no-cookies",
+   "note": "Find emails by LinkedIn URLs instantly!",
+   "note_es": "Encuentra emails a partir de URLs de LinkedIn, sin cookies."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "b2bsearch/linkedin-to-phone",
+   "note": "Turn LinkedIn profile URLs, emails or names into verified mobile numbers on record, with full name, job title, company and location.",
+   "note_es": "Convierte URLs de perfiles, emails o nombres de LinkedIn en móviles verificados en registro, con nombre, cargo, empresa y ubicación."
+  },
+  {
+   "group": "LinkedIn scrapers",
+   "id": "b2bsearch/linkedin-email-finder",
+   "note": "LinkedIn email finder: paste profile URLs, get the addresses on record, never pattern guesses.",
+   "note_es": "Buscador de emails de LinkedIn: facilita URLs de perfiles y obtén las direcciones que constan en registro, nunca patrones estimados."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "apidojo/twitter-scraper-lite",
+   "note": "Tweets, profiles and searches from X without an API key, with event-based pricing.",
+   "name": "Twitter (X) Scraper Lite",
+   "note_es": "Publicaciones, perfiles y búsquedas de X sin clave de API, con precios por evento."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "apidojo/tweet-scraper",
+   "note": "Lightning-fast search, URL, list, and profile scraping, with customizable filters.",
+   "note_es": "Extracción de publicaciones de X por búsqueda, URL, lista y perfil, con filtros configurables."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest",
+   "note": "Cheapest Tweet Scraper / Twitter Scraper & X Scraper From $0.10/1K ($0.10/1K on Gold+, $0.14/1K on FreeSilver · $0 Compute Fee · Free-Plan Unlimited, 35,700…",
+   "note_es": "Extrae publicaciones de Twitter/X desde $0,10 por 1.000 tweets, con tarifa de plataforma de $0."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "xquik/x-tweet-scraper",
+   "note": "Twitter scraper & X scraper for tweets, replies, profiles, lists & search from $0.00015 per delivered tweet on every Apify plan.",
+   "note_es": "Extracción de publicaciones, respuestas, perfiles, listas y búsquedas de Twitter/X desde $0,00015 por tweet entregado."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "apidojo/twitter-user-scraper",
+   "note": "Introducing Twitter (X) User Scraper, the ultimate solution for direct user extraction from Twitter (X).",
+   "note_es": "Extracción directa de usuarios de Twitter (X)."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "kaitoeasyapi/premium-x-follower-scraper-following-data",
+   "note": "Cheapest Twitter Followers Scraper, X Follower Scraper & X.com Scraper / Twitter API From $0.10/1K ($0.10/1K Gold+, $0.14/1K FreeSilver · $0 Platform…",
+   "note_es": "Extrae seguidores y seguidos de Twitter/X desde $0,10 por 1.000, con tarifa de plataforma de $0."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "danek/twitter-scraper",
+   "note": "Scrap Twitter fast and easy.",
+   "note_es": "Extrae datos de Twitter de forma rápida y sencilla."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "xquik/x-follower-scraper",
+   "note": "Twitter followers scraper.",
+   "note_es": "Scraper de seguidores de Twitter/X."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "api-ninja/x-twitter-advanced-search",
+   "note": "Advanced X (Twitter) post search with 50+ filters: content, users, geo, time, engagement, media.",
+   "note_es": "Búsqueda avanzada de publicaciones de X (Twitter) con más de 50 filtros: contenido, usuarios, geo, tiempo, interacción y medios."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "scrape.badger/twitter-tweets-scraper",
+   "note": "Scrape X/Twitter tweets for just $0.15 per 1,000 results.",
+   "note_es": "Extrae publicaciones de Twitter/X a $0,15 por 1.000 resultados."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "scraper_one/x-profile-posts-scraper",
+   "note": "Extract posts published by specified X (Twitter) profiles.",
+   "note_es": "Extrae las publicaciones publicadas por perfiles concretos de X (Twitter)."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "automation-lab/twitter-trends-scraper",
+   "note": "Extract real-time trending topics and hashtags from Twitter/X, with tweet volume when X reports it, for 62 countries and 400+ cities, plus past hourly trend…",
+   "note_es": "Temas y hashtags en tendencia en Twitter/X en tiempo real, con volumen de tweets cuando X lo informa, para 62 países y más de 400 ciudades."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "xquik/x-reply-scraper",
+   "note": "Twitter replies scraper for X replies, comments & whole conversations from $0.00015 per delivered reply.",
+   "note_es": "Respuestas y comentarios de Twitter/X, incluidas conversaciones completas, desde $0,00015 por respuesta entregada."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "altimis/scweet",
+   "note": "Twitter scraper, X scraper and tweet scraper with no login and no cookies.",
+   "note_es": "Scraper de Twitter y X que extrae tweets sin iniciar sesión ni usar cookies."
+  },
+  {
+   "group": "X (Twitter) scrapers",
+   "id": "delicious_zebu/ultimate-x-twitter-advanced-search-scraper",
+   "note": "Search X (Twitter) and export tweets without logging in.",
+   "note_es": "Busca en X (Twitter) y exporta publicaciones sin iniciar sesión."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-posts-scraper",
+   "note": "Public posts of Facebook pages with reactions, comments and shares.",
+   "note_es": "Publicaciones públicas de páginas de Facebook con reacciones, comentarios y compartidos."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-pages-scraper",
+   "note": "Facebook page details: category, contact data, followers and ratings.",
+   "note_es": "Detalles de páginas de Facebook: categoría, datos de contacto, seguidores y valoraciones."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-groups-scraper",
+   "note": "Public posts from Facebook groups, to listen to communities.",
+   "note_es": "Publicaciones públicas de grupos de Facebook para escuchar a las comunidades."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-comments-scraper",
+   "note": "Extract data from hundreds of Facebook comments from one or multiple Facebook posts.",
+   "note_es": "Extrae datos de cientos de comentarios de una o varias publicaciones de Facebook."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "danek/facebook-search-ppr",
+   "note": "Scrap Facebook search results fast and easy.",
+   "note_es": "Extrae los resultados de búsqueda de Facebook de forma rápida y sencilla."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "scraper_one/facebook-posts-search",
+   "note": "Search for Facebook posts using keywords or hashtags.",
+   "note_es": "Busca publicaciones de Facebook por palabras clave o hashtags."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-marketplace-scraper",
+   "note": "Extract data from one or multiple Facebook Marketplace listings.",
+   "note_es": "Extrae datos de uno o varios anuncios de Facebook Marketplace."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "scrapeforge/facebook-search-posts",
+   "note": "Search Facebook posts, pages, groups, people, videos and events by keyword.",
+   "note_es": "Busca en Facebook publicaciones, páginas, grupos, personas, vídeos y eventos por palabra clave."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "powerai/facebook-post-search-scraper",
+   "note": "Extract Facebook posts by keyword with advanced filters, supporting auto-pagination and up to 5000 results per run.",
+   "note_es": "Publicaciones de Facebook por palabra clave con filtros avanzados, paginación automática y hasta 5.000 resultados por ejecución."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-search-scraper",
+   "note": "Scrape Facebook search results: posts, pages, profiles, and reels.",
+   "note_es": "Resultados de búsqueda de Facebook: publicaciones, páginas, perfiles y reels."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "curious_coder/facebook-marketplace",
+   "note": "Scrape facebook marketplace listings from search URLs or using filters and get complete details including seller info.",
+   "note_es": "Extrae anuncios de Facebook Marketplace desde URLs de búsqueda o con filtros, con todos los detalles, incluida la información del vendedor."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-events-scraper",
+   "note": "Facebook Events Scraper extracts data such as event name, location, description or number of users who are interested.",
+   "note_es": "Extrae datos de eventos de Facebook: nombre, ubicación, descripción o número de usuarios interesados."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "memo23/facebook-public-group-posts-scraper",
+   "note": "[Only $1.5] Scrape Facebook public group posts and comments: text, dates, media URLs, author info, engagement metrics (likes/shares) and full comment threads.",
+   "note_es": "Publicaciones y comentarios de grupos públicos de Facebook: texto, fechas, URLs de medios, autor, métricas (me gusta, compartidos) e hilos, por solo $1,5."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "memo23/facebook-marketplace-scraper-ppe",
+   "note": "$1.50/1K Facebook Marketplace scraper with no cookies or login, maintained so your pipeline doesn't break mid-contract.",
+   "note_es": "Scraper de Facebook Marketplace a $1,50 por 1.000, sin cookies ni inicio de sesión, con mantenimiento para que no se rompa a mitad de contrato."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-photos-scraper",
+   "note": "Extract data from one or multiple Facebook images.",
+   "note_es": "Extrae datos de una o varias imágenes de Facebook."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "thedoor/facebook-comment-scraper",
+   "note": "$0.25 per 1,000 comments, 10x cheaper, no cookies.",
+   "note_es": "Comentarios de Facebook a $0,25 por 1.000, sin cookies y a un precio claramente más bajo."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-page-contact-information",
+   "note": "Get Facebook pages addresses, email, likes, website, check-ins, and phone information",
+   "note_es": "Obtiene las direcciones, emails, me gusta, web, check-ins y teléfonos de páginas de Facebook."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "scraper_one/facebook-posts-scraper",
+   "note": "Scrape Facebook posts from Facebook profiles, pages, groups etc.",
+   "note_es": "Extrae publicaciones de Facebook de perfiles, páginas, grupos y más."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "thedoor/facebook-group-post-scraper",
+   "note": "$0.0015 per post, no cookies.",
+   "note_es": "$0,0015 por publicación, sin cookies."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-followers-following-scraper",
+   "note": "Extract data from Facebook pages and profiles about its followers and profiles it follows.",
+   "note_es": "Extrae de páginas y perfiles de Facebook los datos de sus seguidores y de los perfiles que siguen."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "topapi/facebook-search-posts-scraper",
+   "note": "Search public Facebook posts by keyword and get one row per post: text, author Page or profile, date, reactions by type, comments, shares, video views…",
+   "note_es": "Busca publicaciones públicas de Facebook por palabra clave y da una fila por anuncio: texto, autor, fecha, reacciones por tipo, comentarios y compartidos."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-video-search-scraper",
+   "note": "Add keywords and extract all associated Facebook reels and videos.",
+   "note_es": "Introduce palabras clave y extrae todos los reels y vídeos de Facebook asociados."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "whoareyouanas/facebook-group-scraper",
+   "note": "Scrape posts from public & private Facebook groups and page.",
+   "note_es": "Extrae publicaciones de grupos y páginas de Facebook, tanto públicas como privadas."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "datahamster/facebook-groups-search",
+   "note": "Facebook groups search by keyword: find public groups and get member count, privacy, description, group id, and any website or email the group published in…",
+   "note_es": "Busca grupos de Facebook por palabra clave: grupos públicos con número de miembros, privacidad, descripción, ID y web o email publicados."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-url-to-id",
+   "note": "Scraping any Facebook URL as data object with internal Facebook ID and metadata if-when available.",
+   "note_es": "Extrae cualquier URL de Facebook como objeto de datos con su ID interno y metadatos, si están disponibles."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apify/facebook-likes-scraper",
+   "note": "Extract Facebook likes data from one or multiple Facebook posts.",
+   "note_es": "Extrae los datos de los me gusta de una o varias publicaciones de Facebook."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "unseenuser/fb-reels",
+   "note": "Scrape and download public Facebook Reels in bulk from any page or profile: direct MP4 URLs, view counts, play time, audio track, verified-author flag.",
+   "note_es": "Extrae y descarga en bloque reels públicos de Facebook de cualquier página o perfil: URLs MP4, visualizaciones, duración, audio e indicador de autor verificado."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "memo23/facebook-search-groups-scraper",
+   "note": "Find Facebook groups by keyword without login, cookies or a browser.",
+   "note_es": "Encuentra grupos de Facebook por palabra clave, sin iniciar sesión, sin cookies y sin navegador."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "sian.agency/facebook-ai-transcript-extractor",
+   "note": "Facebook video and Reel transcript extractor.",
+   "note_es": "Extrae transcripciones de vídeos y reels de Facebook."
+  },
+  {
+   "group": "Facebook scrapers",
+   "id": "apple_yang/facebook-video-audio-downloader",
+   "note": "Facebook Video Downloader API for downloading videos and extracting audio from public posts and pages.",
+   "note_es": "Descarga vídeos y extrae el audio de publicaciones y páginas públicas de Facebook."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "futurizerush/meta-threads-scraper",
+   "note": "Threads scraper for public posts and profiles: search posts by keyword or hashtag, collect an account's posts, replies or reposts, find accounts by keyword…",
+   "note_es": "Escraper de Threads: busca publicaciones por palabra clave o hashtag, recopila publicaciones, respuestas o compartidos de una cuenta y encuentra cuentas."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "eduair94/whatsapp-data-lookup",
+   "note": "Verify any WhatsApp number worldwide.",
+   "note_es": "Verifica cualquier número de WhatsApp en todo el mundo."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "epctex/pinterest-scraper",
+   "note": "Pinterest scraper for pins, boards, idea pages, comments, replies and user profiles from URLs or a keyword.",
+   "note_es": "Extrae pins, tableros, páginas de ideas, comentarios, respuestas y perfiles de usuario de Pinterest a partir de URLs o una palabra clave."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "apify/threads-profile-api-scraper",
+   "note": "Scrape Threads profile info.",
+   "note_es": "Extrae la información del perfil de una cuenta de Threads."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "zen-studio/rednote-search-scraper",
+   "note": "Extract Xiaohongshu (RedNote / ) search results by keyword.",
+   "note_es": "Extrae resultados de búsqueda de Xiaohongshu (RedNote) por palabra clave."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "pro100chok/threads-scraper-usage",
+   "note": "All-in-one Meta Threads scraper: posts, user profiles, replies, reposts, followers, view counts, and keyword/account search with date filters.",
+   "note_es": "Scraper completo de Meta Threads: publicaciones, perfiles, respuestas, compartidos, seguidores, visualizaciones y búsqueda con filtros de fecha."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "futurizerush/threads-user-posts-scraper",
+   "note": "Collect public Threads posts from user profiles without login.",
+   "note_es": "Recopila publicaciones públicas de Threads de perfiles de usuario, sin iniciar sesión."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "zen-studio/douyin-search-scraper",
+   "note": "Search Douyin () across up to 50 keywords.",
+   "note_es": "Busca en Douyin con hasta 50 palabras clave."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "muhammetakkurtt/truth-social-scraper",
+   "note": "Extract Truth Social profile posts with this professional Apify actor tool.",
+   "note_es": "Extrae las publicaciones de perfiles de Truth Social."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "fatihtahta/pinterest-scraper-search",
+   "note": "Scrape Pinterest profiles, pins and boards into clean JSON.",
+   "note_es": "Extrae perfiles, pins y tableros de Pinterest en JSON limpio y estructurado."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "logical_scrapers/threads-post-scraper",
+   "note": "Threads scraper for public posts and replies.",
+   "note_es": "Extrae publicaciones y respuestas públicas de Threads."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "automation-lab/threads-scraper",
+   "note": "Scrape Meta Threads (threads.com / threads.net) posts, profiles, keyword search, accounts by keyword and post URLs.",
+   "note_es": "Extrae publicaciones, perfiles, búsquedas por palabra clave, cuentas y URLs de publicaciones de Meta Threads (threads.com)."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "automation-lab/pinterest-scraper",
+   "note": "Scrape Pinterest pins from search queries or any Pinterest URL: search pages, profiles, boards, pins and pin.it links.",
+   "note_es": "Extrae pins de Pinterest desde búsquedas o cualquier URL de Pinterest: páginas de búsqueda, perfiles, tableros, pins y enlaces pin.it."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "zen-studio/douyin-profile-scraper",
+   "note": "Export Douyin () creator followers, total likes, bio and public IP region.",
+   "note_es": "Exporta seguidores, likes totales, bio y región de IP pública de creadores de Douyin."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "devscrapper/whatsapp-number-validator",
+   "note": "Instantly verify if a phone number is active on WhatsApp.",
+   "note_es": "Verifica al instante si un número de teléfono está activo en WhatsApp."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "lergassy/threads-scraper",
+   "note": "Scrape Threads posts by username or keyword with view counts on every post, likes, replies.",
+   "note_es": "Extrae publicaciones de Threads por usuario o palabra clave, con visualizaciones, me gusta y respuestas en cada una."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "themineworks/threads-scraper",
+   "note": "Scrape Meta Threads (threads.com) posts, profiles, hashtags & search.",
+   "note_es": "Extrae publicaciones, perfiles, hashtags y búsquedas de Meta Threads (threads.com)."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "natanielsantos/douyin-scraper",
+   "note": "This powerful tool enables you to extract data from Douyin (), the Chinese version of TikTok.",
+   "note_es": "Herramienta para extraer datos de Douyin, la versión china de TikTok."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "truefetch/telegram-channel-message",
+   "note": "Telegram channel messages scraper API for public chats.",
+   "note_es": "Extrae mensajes de canales públicos de Telegram."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "vero-api/whatsapp-scraper",
+   "note": "Extract publicly available contact and business profile information from WhatsApp and WhatsApp Business.",
+   "note_es": "Extrae la información de contacto y de perfil de negocio disponible públicamente en WhatsApp y WhatsApp Business."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "akula.marketing/Telegram-Get-Phone-Info",
+   "note": "Look up Telegram accounts by phone number.",
+   "note_es": "Busca cuentas de Telegram por número de teléfono."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "tri_angle/snapchat-scraper",
+   "note": "Scrape public Snapchat profiles by username or URL: subscriber count, bio, and website, plus their stories and Spotlight videos with views and media links.",
+   "note_es": "Extrae perfiles públicos de Snapchat por usuario o URL: seguidores, bio y web, además de sus historias y vídeos de Spotlight con visualizaciones y medios."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "blueskyscraper/1688-image-search-scraper",
+   "note": "1688 reverse image search by photo link (Amazon, AliExpress, Shopify): matching factory listings with CNY and USD price, MOQ, units sold, repeat-buyer rate…",
+   "note_es": "Búsqueda inversa de imágenes en 1688 (Amazon, AliExpress, Shopify): fábricas con precio en CNY y USD, MOQ, unidades vendidas y tasa de recompra."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "blueskyscraper/alibaba-products-scraper",
+   "note": "Alibaba scraper: search Alibaba.com by keyword and get products with price range, quantity price tiers and minimum order (MOQ), plus supplier country…",
+   "note_es": "Busca en Alibaba.com por palabra clave y obtén productos con rango de precios, tramos por cantidad, MOQ y país del proveedor."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "lergassy/threads-search-scraper",
+   "note": "Search Meta Threads posts by keyword or hashtag: text, author, time, likes, replies, reposts, media, language and view counts.",
+   "note_es": "Busca publicaciones de Meta Threads por palabra clave o hashtag: texto, autor, hora, me gusta, respuestas, compartidos, medios, idioma y visualizaciones."
+  },
+  {
+   "group": "Threads, Pinterest, Telegram and other networks",
+   "id": "logical_scrapers/threads-search-scraper",
+   "note": "[$2.49-$1.99/ 1,000] Search Threads posts by keyword or hashtag, no login.",
+   "note_es": "Busca publicaciones de Threads por palabra clave o hashtag sin iniciar sesión, a $2,49 y $1,99 por 1.000."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "harshmaur/reddit-scraper",
+   "note": "Reddit posts, comments, subreddits and keyword search, no API key or login.",
+   "note_es": "Publicaciones, comentarios, subreddits y búsqueda por palabra clave en Reddit, sin clave de API ni inicio de sesión."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "harshmaur/reddit-scraper-pro",
+   "note": "Reddit leads and brand mentions: watches buying-intent phrases and competitor names, alerts to Slack or Notion.",
+   "name": "Reddit Scraper Pro",
+   "note_es": "Extrae leads y menciones de marca en Reddit: vigila frases de intención de compra y nombres de competidores, y avisa en Slack o Notion."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "trudax/reddit-scraper-lite",
+   "note": "Pay-per-result Reddit web scraper that crawls posts, comments, communities, and users.",
+   "note_es": "Scraper de Reddit de pago por resultado que extrae publicaciones, comentarios, comunidades y usuarios."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "fatihtahta/reddit-scraper-search-fast",
+   "note": "Extract Reddit posts and full comment threads from searches, subreddits, user pages, and direct post URLs.",
+   "note_es": "Extrae publicaciones de Reddit y sus hilos de comentarios completos desde búsquedas, subreddits, páginas de usuario y URLs de publicaciones."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "automation-lab/reddit-scraper",
+   "note": "Scrape Reddit posts, comments, subreddits, user profiles and Reddit search results.",
+   "note_es": "Extrae publicaciones, comentarios, subreddits, perfiles de usuario y resultados de búsqueda de Reddit."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "practicaltools/apify-reddit-api",
+   "note": "The most affordable Reddit scraper on the store.",
+   "note_es": "Scraper de Reddit de bajo coste en la tienda de Apify."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "clearpath/reddit-post-comments-bulk-scraper",
+   "note": "Scrape Reddit posts with full comment trees.",
+   "note_es": "Extrae publicaciones de Reddit con sus árboles de comentarios completos."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "clearpath/reddit-search-scraper",
+   "note": "Search Reddit posts and comments by keyword and monitor brand mentions on a schedule, for $0.99 per 1,000 results.",
+   "note_es": "Busca publicaciones y comentarios de Reddit por palabra clave y monitoriza menciones de marca de forma programada, a $0,99 por 1.000 resultados."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "harshmaur/reddit-user-scraper",
+   "note": "Scrape any Reddit user's profile from a username or URL karma, account age, and full post and comment history.",
+   "note_es": "Extrae el perfil de cualquier usuario de Reddit desde su usuario o URL: karma, antigüedad de la cuenta e historial completo de publicaciones y comentarios."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "apify/reddit-scraper",
+   "note": "Scrape Reddit posts, comments, communities, and user profiles without a login or API key.",
+   "note_es": "Extrae publicaciones, comentarios, comunidades y perfiles de usuario de Reddit, sin iniciar sesión ni usar clave de API."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "harshmaur/reddit-comments-scraper",
+   "note": "Scrape Reddit comments without the API every comment and nested reply from any post URL, 'load more comments' expanded automatically.",
+   "note_es": "Extrae todos los comentarios y respuestas anidadas de cualquier URL de publicación de Reddit, sin usar la API, expandiendo automáticamente los restantes."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "solidcode/reddit-scraper",
+   "note": "[ $1.8 / 1K] Extract posts, comments, users, and subreddits from Reddit.",
+   "note_es": "Extrae publicaciones, comentarios, usuarios y subreddits de Reddit a $1,8 por 1.000."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "fatihtahta/quora-scraper",
+   "note": "Extracts detailed data from Questions, Answers, Posts, and Profiles for any search query, filter combination, or direct URL on Quora.",
+   "note_es": "Extrae datos detallados de preguntas, respuestas, publicaciones y perfiles de Quora para cualquier búsqueda, combinación de filtros o URL directa."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "harshmaur/reddit-search-scraper",
+   "note": "Search Reddit by keyword and scrape every matching post, comment, and subreddit.",
+   "note_es": "Busca en Reddit por palabra clave y extrae cada publicación, comentario y subreddit que coincida."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "red_crawler/reddit-subreddits",
+   "note": "FREE Reddit subreddit toolkit 8 anonymous lookups: info, rules, sidebar, browse directories, autocomplete, search names, r/popular feed and post listings.",
+   "note_es": "Kit gratuito para subreddits de Reddit con 8 consultas anónimas: información, reglas, directorios, buscar nombres, feed r/popular y publicaciones."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "red_crawler/reddit-search",
+   "note": "FREE Search Reddit for posts, subreddits, or users with filters for sort, time, and subreddit scope.",
+   "note_es": "Búsqueda gratuita de publicaciones, subreddits o usuarios de Reddit con filtros de orden, tiempo y ámbito de subreddit."
+  },
+  {
+   "group": "Reddit, forums and communities",
+   "id": "maged120/discord-username-checker",
+   "note": "Discord username checker: bulk-check whether Discord usernames are available or already taken.",
+   "note_es": "Comprueba en bloque si los nombres de usuario de Discord están disponibles o ya ocupados."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "apify/facebook-ads-scraper",
+   "note": "Ads from the Meta Ad Library (Facebook, Instagram, more): creatives, copy, dates, reach estimates.",
+   "note_es": "Anuncios de la Biblioteca de Anuncios de Meta (Facebook, Instagram y más): creatividades, textos, fechas y estimaciones de alcance."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "jmlp/meta-ad-library-scraper",
+   "note": "Facebook and Instagram ads of any page from the Meta Ad Library: creatives, CTAs, spend, reach, dates.",
+   "name": "Meta Ad Library Scraper",
+   "note_es": "Anuncios de Facebook e Instagram de cualquier página de la Biblioteca de Anuncios de Meta: creatividades, CTAs, gasto, alcance y fechas."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "lexis-solutions/tiktok-ads-scraper",
+   "note": "Current and past ads from the TikTok ad library, for competitor and creative research.",
+   "note_es": "Anuncios actuales y pasados de la biblioteca de anuncios de TikTok, para investigar competidores y creatividades."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "curious_coder/facebook-ads-library-scraper",
+   "note": "Scrape ads from facebook ads library search results and facebook pages.",
+   "note_es": "Extrae anuncios de los resultados de búsqueda de la biblioteca de anuncios de Facebook y de páginas de Facebook."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "igolaizola/facebook-ad-library-scraper",
+   "note": "Extract powerful ad insights from Meta's Facebook Ads Library.",
+   "note_es": "Extrae información de anuncios de la Biblioteca de Anuncios de Facebook de Meta."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "silva95gustavo/linkedin-ad-library-scraper",
+   "note": "Extract ads of any format from LinkedIn Ad Library.",
+   "note_es": "Extrae anuncios de cualquier formato de la Biblioteca de Anuncios de LinkedIn."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "automation-lab/facebook-ads-library",
+   "note": "Scrape Facebook & Instagram ads from the Meta Ad Library: keyword, exact phrase, Page or Ads Library URL; sort by most recent.",
+   "note_es": "Anuncios de Facebook e Instagram de la Biblioteca de Anuncios de Meta por palabra clave, frase exacta, página o URL, ordenados por los más recientes."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "whoareyouanas/meta-ad-scraper",
+   "note": "Scrape Facebook and Instagram ads from the Meta Ad Library by keyword, Page ID, Ad Library URL or ad ID.",
+   "note_es": "Extrae anuncios de Facebook e Instagram de la Biblioteca de Anuncios de Meta por palabra clave, ID de página, URL o ID de anuncio."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "dz_omar/facebook-ads-scraper-pro",
+   "note": "Scrape Facebook's Ad Library by keyword, advertiser, page ID or pasted URL: ad text, creatives, CTA, dates, platforms and countries, plus optional EU reach…",
+   "note_es": "Busca en la Biblioteca de Anuncios de Facebook por palabra clave, anunciante, página o URL: texto, creatividades, CTA, fechas, plataformas, países y alcance UE."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "memo23/facebook-ads-library-scraper-ppe",
+   "note": "From $0.30/1K ($0.50/1K Free) search the Facebook & Meta Ad Library by keyword or page URL and export every ad: creatives, copy, spend & impressions, EU…",
+   "note_es": "Busca en la Biblioteca de Anuncios de Facebook y Meta por palabra clave o URL de página y exporta cada anuncio: creatividades, textos, gasto e impresiones."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "automly/facebook-ad-library-scraper",
+   "note": "Scrape Facebook and Instagram ads from the Meta Ad Library by keyword, Page or Ad Library link: ad text, images, videos, start and end dates, spend, reach…",
+   "note_es": "Anuncios de Facebook e Instagram de la Biblioteca de Anuncios de Meta por palabra clave, página o URL: texto, imágenes, vídeos, fechas, gasto y alcance."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "ivanvs/linkedin-ad-library-scraper",
+   "note": "Extract details about ads from LinkedIn Ad Library.",
+   "note_es": "Extrae detalles de los anuncios publicados en la Biblioteca de Anuncios de LinkedIn."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "silva95gustavo/google-ads-scraper",
+   "note": "Extract up to 400 ads per minute along with text, image and video ads from Google Ads, scraped from the ad library provided by the Google Ads Transparency…",
+   "note_es": "Extrae hasta 400 anuncios por minuto de Google Ads, de texto, imagen y vídeo, desde la biblioteca de anuncios de Google Ads Transparency."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "lexis-solutions/google-ads-scraper",
+   "note": "[From $0.77/ 1,000+Usage] Scrape any company's current & past Google ads faster than any competitor with unique extra fields they don't have.",
+   "note_es": "Extrae los anuncios de Google, actuales y pasados, de cualquier empresa, con campos extra singulares, desde $0,77 por 1.000 más uso."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "memo23/google-ad-transparency-scraper-cheerio",
+   "note": "Search Google Ads Transparency Center by keyword, advertiser domain or AR id.",
+   "note_es": "Busca en el Centro de Transparencia de Google Ads por palabra clave, dominio del anunciante o ID AR."
+  },
+  {
+   "group": "Ad libraries and competitor ads",
+   "id": "scrapesage/google-ads-transparency-scraper",
+   "note": "Scrape ads from the Google Ads Transparency Center by brand, domain or advertiser.",
+   "note_es": "Extrae anuncios del Centro de Transparencia de Google Ads por marca, dominio o anunciante."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "memo23/trustpilot-scraper-ppe",
+   "note": "Every Trustpilot review of a company, past the ~200 review web cap, only new ones on each run.",
+   "name": "Trustpilot Reviews Scraper",
+   "note_es": "Todas las reseñas de una empresa en Trustpilot, superando el límite de unas 200 reseñas de la web, y solo las nuevas en cada ejecución."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "compass/Google-Maps-Reviews-Scraper",
+   "note": "Reviews of Google Maps places with ratings, dates and owner replies.",
+   "note_es": "Reseñas de lugares de Google Maps con valoraciones, fechas y respuestas del propietario."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "apify/facebook-reviews-scraper",
+   "note": "Extract data from hundreds of Facebook reviews from one or multiple Facebook pages.",
+   "note_es": "Extrae datos de cientos de reseñas de una o varias páginas de Facebook."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "voyager/booking-reviews-scraper",
+   "note": "Scraper to get reviews from hotels, apartments and other accommodations listed on the Booking.com portal.",
+   "note_es": "Extrae reseñas de hoteles, apartamentos y otros alojamientos del portal Booking.com."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "maxcopell/tripadvisor",
+   "note": "This unofficial Tripadvisor API is a data extraction tool able to get data on hotels, restaurants, things to do, vacation rentals, attractions, tours, and…",
+   "note_es": "Extrae datos de hoteles, restaurantes, actividades, alquileres vacacionales, atracciones y tours de Tripadvisor."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "clearpath/shopify-store-leads",
+   "note": "Scrape Shopify store leads by keyword or category.",
+   "note_es": "Extrae leads de tiendas Shopify por palabra clave o categoría."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "memo23/apify-clutch-cheerio",
+   "note": "Clutch.co scraper for B2B lead gen: agency profiles with 30+ fields, reviews, hourly rates, employee counts, contact emails and buyer leads with budgets.",
+   "note_es": "Scraper de Clutch.co para leads B2B: perfiles de agencias con más de 30 campos, reseñas, tarifas, empleados, emails de contacto y leads con presupuestos."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "zen-studio/yandex-maps-scraper",
+   "note": "Unofficial Yandex Maps API.",
+   "note_es": "API no oficial de Yandex Maps."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "omkar-cloud/g2-product-scraper",
+   "note": "Scrape G2 reviews fast, accurate and detailed reviewer job title, company size, industry, split answers and badges plus products, pricing, categories…",
+   "note_es": "Extrae reseñas de G2 con el cargo del reseñador, tamaño de empresa, sector, respuestas e insignias, además de productos, precios y categorías."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "delicious_zebu/amazon-reviews-scraper-with-advanced-filters",
+   "note": "Extract Amazon reviews from any ASIN or URL across 16 Amazon marketplaces: rating, title, text, date, country, photos, videos, verified badge and helpful…",
+   "note_es": "Reseñas de Amazon de cualquier ASIN o URL en 16 marketplaces: valoración, título, texto, fecha, país, fotos, vídeos y distintivo de compra verificada."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "zen-studio/taobao-detail-scraper",
+   "note": "Extract SKUs, prices, attributes, optional reviews, images, videos, shop data, and category metadata from Taobao () and Tmall () product URLs or item IDs.",
+   "note_es": "Extrae SKUs, precios, atributos, reseñas opcionales, imágenes, vídeos, datos de tienda y metadatos de categorías de Taobao y Tmall, por URL o ID de producto."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "zen-studio/aliexpress-scraper",
+   "note": "Extract AliExpress products with exact sales counts, prices, every variant with its own stock, seller stats, and buyer reviews with photos.",
+   "note_es": "Extrae productos de AliExpress con cifras exactas de ventas, precios, variantes con su stock, datos del vendedor y reseñas de compradores con fotos."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "zen-studio/taobao-search-scraper",
+   "note": "Extract Taobao () and Tmall () prices, SKUs, reviews, shop data, images, and attributes by keyword.",
+   "note_es": "Extrae precios, SKUs, reseñas, datos de tienda, imágenes y atributos de Taobao y Tmall por palabra clave."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "blackfalcondata/trustpilot-reviews-scraper",
+   "note": "$0.25 per 1,000 reviews.",
+   "note_es": "$0,25 por 1.000 reseñas."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "automation-lab/trustpilot",
+   "note": "Scrape Trustpilot reviews by company domain, past the 200-review page limit: rating, text, reviewer country, verification, replies and TrustScore.",
+   "note_es": "Extrae reseñas de Trustpilot por dominio, superando el límite de 200 reseñas de la página: valoración, texto, país, verificación, respuestas y TrustScore."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "web_wanderer/google-reviews-scraper",
+   "note": "Scrape all Google Maps reviews using keywords, place URLs, or IDs.",
+   "note_es": "Extrae reseñas de Google Maps usando palabras clave, URLs de lugares o IDs."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "kaix/google-maps-reviews-scraper",
+   "note": "~$0.04/1K reviews + FREE review photos Extract all reviews with ratings, text, translations, photos, author details, owner responses, structured…",
+   "note_es": "Extrae todas las reseñas con valoraciones, texto, traducciones, fotos, detalles del autor y respuestas del propietario, a unos $0,04 por 1.000 más fotos gratis."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "thewolves/google-play-reviews-scraper",
+   "note": "Google Play reviews scraper API at $0.10 per 1,000 reviews.",
+   "note_es": "Extrae reseñas de Google Play a $0,10 por 1.000 reseñas."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "neatrat/google-play-store-reviews-scraper",
+   "note": "Scrape thousands of Google Play Store reviews with advanced filters.",
+   "note_es": "Extrae miles de reseñas de Google Play Store con filtros avanzados."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "theagents/googleplay-reviews",
+   "note": "Fast and efficient Google Play Store review scraper that extracts user feedback with precision.",
+   "note_es": "Extrae con precisión las reseñas de Google Play Store y las opiniones de los usuarios."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "maxcopell/tripadvisor-reviews",
+   "note": "Get and download reviews for chosen places on Tripadvisor.",
+   "note_es": "Obtiene y descarga las reseñas de los lugares que elijas en Tripadvisor."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "memo23/g2-scraper",
+   "note": "Scrape G2.com software reviews search by product name (Slack, HubSpot) or by category, no G2 URL needed.",
+   "note_es": "Extrae reseñas de software de G2.com por nombre de producto (Slack, HubSpot) o por categoría, sin necesidad de URL de G2."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "azzouzana/g2-scraper",
+   "note": "From $0.7/1K Scrape G2 product reviews by URL or slug.",
+   "note_es": "Extrae reseñas de productos de G2 por URL o slug, desde $0,7 por 1.000."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "thewolves/appstore-reviews-scraper",
+   "note": "App Store reviews scraper for brand monitoring and sentiment analysis.",
+   "note_es": "Extrae reseñas del App Store para monitorizar marcas y analizar su sentimiento."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "johnvc/apple-app-store-reviews-api",
+   "note": "Apple App Store Reviews API.",
+   "note_es": "Extrae las reseñas de la App Store de Apple."
+  },
+  {
+   "group": "Reviews and reputation",
+   "id": "memo23/google-maps-reviews-scraper",
+   "note": "Fast Google Maps reviews scraper from $0.25/1K.",
+   "note_es": "Scraper rápido de reseñas de Google Maps desde $0,25 por 1.000."
+  },
+  {
+   "group": "Google Maps and local businesses",
+   "id": "compass/crawler-google-places",
+   "note": "Businesses from Google Maps by search and area: name, address, phone, website, rating.",
+   "note_es": "Negocios de Google Maps por búsqueda y zona: nombre, dirección, teléfono, web y valoración."
+  },
+  {
+   "group": "Google Maps and local businesses",
+   "id": "lukaskrivka/google-maps-with-contact-details",
+   "note": "Google Maps businesses plus the emails and social links found on their websites.",
+   "name": "Google Maps Email Extractor",
+   "note_es": "Negocios de Google Maps junto con los emails y enlaces sociales que aparecen en sus webs."
+  },
+  {
+   "group": "Google Maps and local businesses",
+   "id": "vortex_data/google-maps",
+   "note": "Stop wasting your budget on slow, resource-heavy browser-based scrapers.",
+   "note_es": "Ahorra frente a los scrapers de Google Maps basados en navegador, lentos y con alto consumo de recursos."
+  },
+  {
+   "group": "Google Maps and local businesses",
+   "id": "scraperlink/google-maps-scraper",
+   "note": "$0.25/1K results **CHEAPEST** Google Maps Scraper on Apify 10× cheaper than competitors.",
+   "note_es": "Scraper de Google Maps a $0,25 por 1.000 resultados, con un precio claramente por debajo del de la competencia."
+  },
+  {
+   "group": "Google Maps and local businesses",
+   "id": "kaix/google-maps-places-scraper",
+   "note": "~$0.06/1K places + FREE contact details (email, phone, and more..) Scrape businesses and locations with 76+ fields per place including photos, review…",
+   "note_es": "Extrae negocios y lugares de Google Maps con más de 76 campos por lugar, incluidas fotos y reseñas, a unos $0,06 por 1.000 más datos de contacto gratis."
+  },
+  {
+   "group": "Google Maps and local businesses",
+   "id": "m_mamaev/2gis-places-scraper",
+   "note": "Извлекайте данные из тысяч мест и предприятий на 2ГИС, включая номера телефонов, соцсети, сайты.",
+   "note_es": "Extrae datos de miles de lugares y empresas de 2GIS, incluidos teléfonos, redes sociales y webs."
+  },
+  {
+   "group": "Google Maps and local businesses",
+   "id": "microworlds/crawler-google-places",
+   "note": "Extract data from thousands of Google Maps locations and businesses, including reviews, reviewer details, images, contact info, including full name, email…",
+   "note_es": "Datos de miles de ubicaciones y negocios de Google Maps: reseñas, detalles de reseñadores, imágenes, emails, teléfonos y más datos de contacto."
+  },
+  {
+   "group": "Google Maps and local businesses",
+   "id": "poidata/google-maps-scraper",
+   "note": "$0.40/1K results Get emails, phones, websites, social profiles, addresses, ratings, reviews, hours & more.",
+   "note_es": "A $0,40 por 1.000 resultados, obtén emails, teléfonos, webs, perfiles sociales, direcciones, valoraciones, reseñas y horarios."
+  },
+  {
+   "group": "Google Maps and local businesses",
+   "id": "damilo/google-maps-scraper",
+   "note": "Scrape business listings from Google Maps by keyword and location.",
+   "note_es": "Extrae negocios de Google Maps por palabra clave y ubicación."
+  },
+  {
+   "group": "Google Maps and local businesses",
+   "id": "dami_studio/2gis-places-scraper",
+   "note": "2GIS scraper (Парсер 2ГИС) for business listings in Russia, the CIS, the UAE and Cyprus.",
+   "note_es": "Scraper de 2GIS para negocios de Rusia, la CEI, EAU y Chipre."
+  },
+  {
+   "group": "Google Maps and local businesses",
+   "id": "blackfalcondata/google-maps-no-website-leads-scraper",
+   "note": "Find local businesses with NO website on Google Maps (google.com/maps) name · category · address · phone · rating · reviews & a 0100 lead score.",
+   "note_es": "Encuentra negocios locales sin web en Google Maps: nombre, categoría, dirección, teléfono, valoración, reseñas y una puntuación de lead de 0 a 100."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "vdrmota/contact-info-scraper",
+   "note": "Emails, phones and social profiles (LinkedIn, Instagram, Telegram and more) from any list of websites.",
+   "note_es": "Emails, teléfonos y perfiles sociales (LinkedIn, Instagram, Telegram y más) de cualquier lista de webs."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "michael.g/email-verifier-validator",
+   "note": "Bulk email verification to clean a list and cut bounces before outreach.",
+   "note_es": "Verificación de emails en bloque para limpiar listas y reducir rebotes antes del outreach."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "pnda/shopify-woocommerce-stores",
+   "note": "Shopify & WooCommerce store leads: one ecommerce leads database of 7.8M stores (3.57M Shopify, 4.29M WooCommerce) with emails, phones and socials.",
+   "note_es": "Leads de tiendas con una base de datos de 7,8M de tiendas de ecommerce (3,57M Shopify, 4,29M WooCommerce) con emails, teléfonos y redes sociales."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "thenetaji/website-email-scraper",
+   "note": "The Actor crawls a website and returns one evidence-rich record per URL supplied: emails, phone numbers, social profiles, and addresses, each with a…",
+   "note_es": "Rastrea una web y devuelve un registro detallado por URL: emails, teléfonos, perfiles sociales y direcciones, cada uno con su evidencia."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "pipelinelabs/leads-finder-with-emails-apollo-lusha-zoominfo",
+   "note": "Find verified B2B leads with emails, LinkedIn URLs & phone numbers.",
+   "note_es": "Encuentra leads B2B verificados con emails, URLs de LinkedIn y teléfonos."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "bounceverify/bounceverify-email-verifier",
+   "note": "Bulk email verifier & validator with SMTP validation, catch-all detection, and disposable filtering.",
+   "note_es": "Verificador y validador de emails en bloque con validación SMTP, detección de catch-all y filtrado de correo desechable."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "pipelinelabs/lead-scraper-apollo-zoominfo-lusha",
+   "note": "Find Leads With Emails, LinkedIn URL, Phone Numbers, & More!",
+   "note_es": "Encuentra leads con emails, URLs de LinkedIn, teléfonos y más."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "clearpath/sahibinden-scraper-pro",
+   "note": "Extract phone numbers, prices, locations, photos, and seller details from Sahibinden listing, category, and search URLs.",
+   "note_es": "Extrae teléfonos, precios, ubicaciones, fotos y datos de vendedores de URLs de anuncios, categorías y búsquedas de Sahibinden."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "checkthatphone/phone-validator",
+   "note": "Live carrier lookup for US & Canada numbers, $10 per 1,000.",
+   "note_es": "Consulta de operadora en vivo para números de EE. UU. y Canadá, a $10 por 1.000."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "clearpath/email-finder-api",
+   "note": "Find verified business emails using first name, last name, and company domain.",
+   "note_es": "Encuentra emails de empresa verificados usando nombre, apellido y dominio de la empresa."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "blessiticus/email-verifier-pro",
+   "note": "Bulk email verifier & validator with live SMTP checks.",
+   "note_es": "Verificador y validador de emails en bloque con comprobaciones SMTP en vivo."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "neuralverge/neuralverge-phone-enrichment",
+   "note": "Reverse phone lookup: returns name, emails, company, location and carrier behind a number and in some cases a linked LinkedIn or social profile.",
+   "note_es": "Búsqueda inversa de teléfono: devuelve el nombre, emails, empresa, ubicación y operadora de un número y, a veces, un perfil de LinkedIn asociado."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "b2bsearch/b2b-leads-finder",
+   "note": "B2B leads with emails by job title, seniority, country, industry and company size: every lead has a live email (work at the current company or personal)…",
+   "note_es": "Leads B2B con emails por cargo, antigüedad, país, sector y tamaño de empresa: cada lead incluye un email activo, laboral o personal."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "disarming_screw-owner/1-2-000-leads-apollo-scraper-replacement-b2b-b2c-leads",
+   "note": "$0.50/1k leads 2× cheaper than every Apollo alternative.",
+   "note_es": "Leads a $0,50 por 1.000, la mitad de precio que las alternativas de Apollo."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "memo23/allegro-scraper",
+   "note": "Scrape Allegro.pl products by keyword, category, seller or offer URL fast and low-cost at scale.",
+   "note_es": "Extrae productos de Allegro.pl por palabra clave, categoría, vendedor o URL de oferta, de forma rápida y barata a gran escala."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "akhil_rajesh/contact-details-scraper",
+   "note": "Contact details scraper and email extractor for any list of websites: emails with a free mail-server check, phones, social profiles, contact forms and who…",
+   "note_es": "Extrae datos de contacto de listas de webs: emails con comprobación gratuita del servidor de correo, teléfonos, perfiles sociales y formularios de contacto."
+  },
+  {
+   "group": "Leads, emails and contact enrichment",
+   "id": "pnda/email-verifier",
+   "note": "Email verifier and email checker: verify email addresses in bulk with a live SMTP mailbox check, MX, catch-all, disposable and role detection.",
+   "note_es": "Verifica direcciones de email en bloque con comprobación SMTP en vivo, MX, detección de catch-all, correos desechables y cuentas genéricas."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "apify/google-search-scraper",
+   "note": "Google results by country and language: organic, paid, AI Overviews, People Also Ask and related queries.",
+   "note_es": "Resultados de Google por país e idioma: orgánicos, de pago, AI Overviews, People Also Ask y consultas relacionadas."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "scraperlink/google-search-results-serp-scraper",
+   "note": "~$0.05/1K results ($0.50/1,000 SERPs) **CHEAPEST** Google Search Results (SERP) Scraper with real-time SERP data and support for multiple countries.",
+   "note_es": "Scraper de resultados de búsqueda de Google (SERP) con datos en tiempo real y varios países, a unos $0,05 por 1.000 resultados ($0,50 por 1.000 SERPs)."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "tri_angle/similarweb-scraper",
+   "note": "A simple but powerful scraper for similarweb.com.",
+   "note_es": "Scraper sencillo y potente para similarweb.com."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "curious_coder/similarweb-scraper",
+   "note": "Scrape similarweb to get insights for websites in bulk including website traffic, pages per visit, time spent on website, bounce rate, rank, etc",
+   "note_es": "Extrae datos de Similarweb de varias webs en bloque: tráfico, páginas por visita, tiempo en el sitio, tasa de rebote y ranking."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "memo23/keyword-metrics",
+   "note": "Keyword search volume, CPC, competition, difficulty and search intent from Google Ads and Bing, with up to ~7 years of monthly history and a trend flag.",
+   "note_es": "Volumen de búsqueda, CPC, competencia, dificultad e intención de búsqueda de Google Ads y Bing, con unos 7 años de historia mensual y señal de tendencia."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "tri_angle/fast-similarweb-scraper",
+   "note": "Get Similarweb traffic data for any website: monthly visits, global and country rank, top countries, and top keywords.",
+   "note_es": "Datos de tráfico de Similarweb de cualquier web: visitas mensuales, ranking global y por país, principales países y palabras clave."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "pro100chok/ahrefs-seo-tools",
+   "note": "Extract all SEO data from Ahrefs in one Actor: Domain Rating, backlinks, keyword research (20 engines incl.",
+   "note_es": "Extrae todos los datos SEO de Ahrefs en un Actor: Domain Rating, backlinks e investigación de palabras clave con 20 motores."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "pnda/semrush-keyword",
+   "note": "Semrush keyword research API, no login or subscription: keyword ideas with search volume, keyword difficulty, CPC and intent, plus domain overview…",
+   "note_es": "Investigación de palabras clave de Semrush sin inicio de sesión ni suscripción: ideas con volumen, dificultad, CPC e intención, y resumen de dominio."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "igolaizola/google-search-scraper-ppe",
+   "note": "$0.15 per 1000 results Fast & Low Cost Google Search scraper that returns clean, structured SERP data.",
+   "note_es": "Scraper de Google a $0,15 por 1.000 resultados, rápido y de bajo coste, que devuelve datos SERP limpios y estructurados."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "apidojo/google-search-scraper",
+   "note": "SERP - Google Search Scraper with unbeatable pricing!",
+   "note_es": "Scraper de búsqueda de Google (SERP)."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "pro100chok/similarweb-scraper",
+   "note": "Extract SimilarWeb data for any domain in seconds.",
+   "note_es": "Extrae datos de SimilarWeb de cualquier dominio en segundos."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "aitorsm/keyword-volume",
+   "note": "Check Google keyword search volume, CPC & competition in bulk: real Keyword Planner data, no Google Ads account needed.",
+   "note_es": "Consulta en bloque el volumen de búsqueda, CPC y competencia de palabras clave de Google con datos reales de Keyword Planner, sin cuenta de Google Ads."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "steadyfetch/keyword-search-volume-scraper",
+   "note": "Google Ads monthly search volume, CPC and competition for your keyword list and keyword ideas real Keyword Planner figures, nothing modelled; a keyword with…",
+   "note_es": "Volumen de búsqueda mensual, CPC y competencia en Google Ads para tu lista de palabras clave e ideas, con cifras reales de Keyword Planner, no estimadas."
+  },
+  {
+   "group": "SEO, SERP and keywords",
+   "id": "automation-lab/google-autocomplete-scraper",
+   "note": "Scrape Google autocomplete (Google Suggest) keyword suggestions with Google's relevance score.",
+   "note_es": "Extrae sugerencias de autocompletado de Google (Google Suggest) con la puntuación de relevancia de Google."
+  },
+  {
+   "group": "AI search and AEO monitoring",
+   "id": "apify/chatgpt-search-scraper",
+   "note": "Runs prompts on ChatGPT search and returns the answer and its cited sources, to track who gets cited.",
+   "note_es": "Ejecuta prompts en la búsqueda de ChatGPT y devuelve la respuesta y sus fuentes citadas, para seguir quién es citado."
+  },
+  {
+   "group": "AI search and AEO monitoring",
+   "id": "apify/perplexity-search-scraper",
+   "note": "Scrape Perplexity AI answers at scale without an API.",
+   "note_es": "Extrae respuestas de Perplexity AI a escala, sin usar su API."
+  },
+  {
+   "group": "AI search and AEO monitoring",
+   "id": "apify/google-ai-overviews-scraper",
+   "note": "Scrape Google AI Overviews for any search query.",
+   "note_es": "Extrae los AI Overviews de Google para cualquier consulta de búsqueda."
+  },
+  {
+   "group": "AI search and AEO monitoring",
+   "id": "apify/gemini-search-scraper",
+   "note": "No-code scraper for Google Gemini AI search.",
+   "note_es": "Scraper sin código para la búsqueda con IA de Google Gemini."
+  },
+  {
+   "group": "AI search and AEO monitoring",
+   "id": "apify/google-ai-mode-scraper",
+   "note": "Scrape Google AI Mode answers for any search query.",
+   "note_es": "Extrae las respuestas del AI Mode de Google para cualquier consulta de búsqueda."
+  },
+  {
+   "group": "AI search and AEO monitoring",
+   "id": "apify/microsoft-copilot-search-scraper",
+   "note": "Scrape Bing Copilot answers from Microsoft at scale without an API.",
+   "note_es": "Extrae respuestas de Bing Copilot de Microsoft a escala, sin usar su API."
+  },
+  {
+   "group": "AI search and AEO monitoring",
+   "id": "borderline/google-lens",
+   "note": "Google Lens / Reverse image search / AI Mode Seamlessly identify text, translate in real time , recognize and classify objects , reverse search images , and…",
+   "note_es": "Google Lens, búsqueda inversa de imágenes y AI Mode: identifica texto, traduce en tiempo real y reconoce y clasifica objetos."
+  },
+  {
+   "group": "Trends, hashtags and social listening",
+   "id": "apify/google-trends-scraper",
+   "note": "Google Trends interest over time and by region, related queries and topics.",
+   "note_es": "Interés de Google Trends a lo largo del tiempo y por región, con consultas y temas relacionados."
+  },
+  {
+   "group": "Trends, hashtags and social listening",
+   "id": "data_xplorer/google-trends-fast-scraper",
+   "note": "Scrape Google Trends without an API key.",
+   "note_es": "Extrae datos de Google Trends sin clave de API."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "apify/e-commerce-scraping-tool",
+   "note": "Product data (title, price, images, reviews) from most online shops, to monitor prices.",
+   "note_es": "Datos de producto (título, precio, imágenes, reseñas) de la mayoría de tiendas online, para monitorizar precios."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "santamaria-automations/amazon-search-scraper",
+   "note": "Extract Amazon products from search results by keyword or search URL in 20 marketplaces: ASIN, title, price, list price, rating, reviews, sponsored, Prime…",
+   "note_es": "Productos de Amazon por palabra clave o URL de búsqueda en 20 marketplaces: ASIN, título, precio, valoración, reseñas, patrocinado y Prime."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "junglee/Amazon-crawler",
+   "note": "Use this Amazon scraper to collect data based on URL and country from the Amazon website.",
+   "note_es": "Extrae datos de la web de Amazon según URL y país."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "caffein.dev/ebay-sold-listings",
+   "note": "Get confirmed eBay sold prices.",
+   "note_es": "Obtiene los precios de venta confirmados de eBay."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "junglee/free-amazon-product-scraper",
+   "note": "Gets you product data from Amazon.",
+   "note_es": "Obtiene datos de productos de Amazon."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "junglee/amazon-bestsellers",
+   "note": "Scrape the Amazon Best Sellers categories and extract details on top 100 most popular items on Amazon.",
+   "note_es": "Extrae las categorías de los Best Sellers de Amazon y los detalles de los 100 artículos más populares."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "memo23/ebay-search-scraper-ppe",
+   "note": "Scrape eBay active & sold listings across 17 marketplaces.",
+   "note_es": "Extrae anuncios activos y vendidos de eBay en 17 marketplaces."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "junglee/amazon-asins-scraper",
+   "note": "Gets you product data from Amazon.",
+   "note_es": "Obtiene datos de productos de Amazon."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "zen-studio/1688-wholesale-scraper",
+   "note": "Extract 50+ fields per product from 1688.com at 250+ products/minute.",
+   "note_es": "Extrae más de 50 campos por producto de 1688.com, a más de 250 productos por minuto."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "automly/amazon-products-scraper---fast-efficient-with-sales-data",
+   "note": "Amazon product scraper: Scrape Amazon products by keyword, product link or ASIN in 20 Amazon stores: price, Best Sellers Rank, monthly sales and revenue…",
+   "note_es": "Extrae productos de Amazon por palabra clave, enlace o ASIN en 20 tiendas: precio, Best Sellers Rank, ventas e ingresos mensuales."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "damilo/google-shopping-apify",
+   "note": "Lightning-fast Google Shopping scraper that captures live product listings straight from Googles Shopping tab.",
+   "note_es": "Extrae productos en vivo del listado de la pestaña Shopping de Google."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "xtracto/shopee-search",
+   "note": "Search Shopee products by keyword, category URL, or any Shopee listing URL.",
+   "note_es": "Busca productos de Shopee por palabra clave, URL de categoría o URL de anuncio."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "epctex/etsy-scraper",
+   "note": "Scrape valuable data from over 4 million Etsy sellers.",
+   "note_es": "Extrae datos de más de 4 millones de vendedores de Etsy."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "zen-studio/ozon-scraper-pro",
+   "note": "Full product data for any Ozon URL or search query: pricing, specs, variants, reviews, sellers, price history.",
+   "note_es": "Datos completos de producto de cualquier URL o búsqueda en Ozon: precios, especificaciones, variantes, reseñas, vendedores e historial de precios."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "gio21/shopee-scraper",
+   "note": "Scrape Shopee products by keyword, category or shop in Brazil, Indonesia, Thailand, Malaysia, Singapore, Philippines, Vietnam and Mexico.",
+   "note_es": "Extrae productos de Shopee por palabra clave, categoría o tienda en Brasil, Indonesia, Tailandia, Malasia, Singapur, Filipinas, Vietnam y México."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "crawleast/1688-image-search-scraper",
+   "note": "1688 reverse image search for Amazon FBA sourcing, dropshipping and private label.",
+   "note_es": "Búsqueda inversa de imágenes en 1688 para sourcing de Amazon FBA, dropshipping y marca privada."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "xtracto/shopee-scraper",
+   "note": "All-in-one Shopee scraper to extract product, search, category, and shop data across multiple countries.",
+   "note_es": "Scraper completo de Shopee para extraer datos de productos, búsquedas, categorías y tiendas en varios países."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "karamelo/mercadolibre-scraper-espanol-castellano",
+   "note": "El Mercadolibre Scraper es una herramienta de raspado web de última generación que te permite recolectar datos públicos de MercadoLibre de forma fácil y…",
+   "note_es": "Extrae datos públicos de MercadoLibre de forma sencilla con esta herramienta de scraping web."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "piotrv1001/aliexpress-listings-scraper",
+   "note": "Search AliExpress by keyword or paste search URLs and get product listings with price, original price, discount, rating and sales volume, in your ship-to…",
+   "note_es": "Busca en AliExpress por palabra clave o pega URLs de búsqueda y obtén productos con precio, descuento, valoración y ventas, según tu país de envío."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "epctex/google-shopping-scraper",
+   "note": "Google Shopping scraper for product results under any country domain.",
+   "note_es": "Extrae resultados de producto de Google Shopping bajo cualquier dominio de país."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "piotrv1001/aliexpress-product-details-scraper",
+   "note": "AliExpress scraper for product pages: paste product URLs, IDs or share links and get every variant with its price and stock, discounts, ratings, units sold…",
+   "note_es": "Pega URLs, IDs o enlaces de producto de AliExpress y obtén cada variante con precio y stock, descuentos, valoraciones y unidades vendidas."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "trovevault/shopify-products-scraper",
+   "note": "Scrape Shopify products with prices, real inventory counts when public, product and variant IDs, SKUs, barcodes and GTINs, named options, weights, images…",
+   "note_es": "Extrae productos de Shopify con precios, inventario real (si es público), IDs de producto y variante, SKUs, GTIN, opciones, pesos e imágenes."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "curious_coder/amazon-scraper",
+   "note": "Scrape amazon products, category pages, search results, amazon best sellers, etc and extract complete details such as description, price, rating…",
+   "note_es": "Extrae productos de Amazon de categorías, resultados de búsqueda y Best Sellers, con detalles como descripción, precio y valoración."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "delicious_zebu/amazon-product-details-scraper",
+   "note": "Turn ASINs or Amazon product URLs into full product records: price, list price, coupons, Best Sellers Rank, variants, stock, delivery date, sellers and…",
+   "note_es": "Convierte ASINs o URLs de Amazon en registros completos: precio, cupones, Best Sellers Rank, variantes, stock, fecha de entrega y vendedores."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "piotrv1001/alibaba-listings-scraper",
+   "note": "Scrape Alibaba search results: prices, MOQ, units sold, supplier, country, Verified and Guaranteed badges, ratings and certifications.",
+   "note_es": "Extrae resultados de búsqueda de Alibaba: precios, MOQ, unidades vendidas, proveedor, país, distintivos Verified y Guaranteed, valoraciones y certificaciones."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "lergassy/shopee-scraper",
+   "note": "Shopee scraper for all 11 countries, no login: search by keyword and get products with price, discount, rating and units sold; also product pages, shops and…",
+   "note_es": "Extrae datos de Shopee en los 11 países, sin iniciar sesión: búsqueda con precio, descuento, valoración y ventas, más páginas de producto y tiendas."
+  },
+  {
+   "group": "E-commerce, products and prices",
+   "id": "maximedupre/product-hunt-scraper",
+   "note": "Collect Product Hunt launches from leaderboards, category or topic pages, keyword searches, and Product Hunt URLs.",
+   "note_es": "Recopila lanzamientos de Product Hunt desde rankings, páginas de categoría o tema, búsquedas por palabra clave y URLs de Product Hunt."
+  },
+  {
+   "group": "Content, news and web crawling",
+   "id": "apify/website-content-crawler",
+   "note": "Crawls a site and returns clean text and markdown: the usual first step for RAG and AI-search audits.",
+   "note_es": "Rastrea un sitio y devuelve texto y markdown limpios: el paso habitual previo a auditorías de RAG y de búsqueda con IA."
+  },
+  {
+   "group": "Content, news and web crawling",
+   "id": "lhotanova/google-news-scraper",
+   "note": "Scrape Google News by keyword, topic or date range, past the 100-result limit.",
+   "note_es": "Busca en Google News por palabra clave, tema o rango de fechas, superando el límite de 100 resultados."
+  },
+  {
+   "group": "Content, news and web crawling",
+   "id": "lukaskrivka/article-extractor-smart",
+   "note": "Smart Article Extractor extracts articles from any scientific, academic, or news website with just one click.",
+   "note_es": "Extrae artículos de cualquier web científica, académica o de noticias con un solo clic."
+  },
+  {
+   "group": "Content, news and web crawling",
+   "id": "data_xplorer/google-news-scraper-fast",
+   "note": "Scrape Google News by keyword, topic or custom dates: more than 100 articles per keyword, sources, images, publication dates and the full article text for free.",
+   "note_es": "Busca en Google News por palabra clave, tema o fechas: más de 100 artículos por palabra clave, fuentes, imágenes, fechas y el texto completo del artículo."
+  },
+  {
+   "group": "Content, news and web crawling",
+   "id": "apify/ai-web-scraper",
+   "note": "AI-first web scraper that extracts structured data from any website using natural-language prompts.",
+   "note_es": "Scraper web centrado en IA: extrae datos estructurados de cualquier web mediante prompts en lenguaje natural."
+  }
+ ]
+}

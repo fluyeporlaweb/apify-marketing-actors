@@ -1,0 +1,28 @@
+name: Suggest an Actor
+description: Propose an Apify Actor for the list
+title: "Suggest: "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Actor URL
+      placeholder: https://apify.com/user/actor
+    validations:
+      required: true
+  - type: textarea
+    id: job
+    attributes:
+      label: Which marketing job does it do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it better than the listed ones?
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: I checked the rules in the README ("How Actors are chosen")
+          required: true
