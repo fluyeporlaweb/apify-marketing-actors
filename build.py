@@ -104,6 +104,63 @@ def rating(s):
     return f"{s['rating']:.1f} ({s['reviews']})" if s["reviews"] else "–"
 
 
+
+# Short keyword paragraph under each category heading (SEO/AEO), in English and Spanish.
+GROUP_INTRO = {
+    "Instagram scrapers": (
+        "The best Apify scrapers for Instagram collect public posts, reels, profiles, comments, hashtags and follower lists without logging in. Use them for competitor research, influencer discovery and content analysis.",
+        "Los mejores scrapers de Instagram en Apify recogen publicaciones, reels, perfiles, comentarios, hashtags y listas de seguidores públicos sin iniciar sesión. Sirven para analizar a la competencia, encontrar influencers y estudiar contenido."),
+    "TikTok scrapers": (
+        "Apify TikTok scrapers extract public videos, profiles, hashtags, sounds, comments and transcripts. Marketers use them to spot trends, study viral hooks and track creators.",
+        "Los scrapers de TikTok en Apify extraen vídeos, perfiles, hashtags, sonidos, comentarios y transcripciones públicas. En marketing se usan para detectar tendencias, estudiar ganchos virales y seguir a creadores."),
+    "YouTube scrapers": (
+        "YouTube scrapers on Apify pull public video details, channel data, comments, subtitles and search results, useful for keyword research, content audits and competitor tracking.",
+        "Los scrapers de YouTube en Apify sacan detalles de vídeos, datos de canales, comentarios, subtítulos y resultados de búsqueda públicos, útiles para investigar palabras clave, auditar contenido y vigilar a la competencia."),
+    "LinkedIn scrapers": (
+        "LinkedIn scrapers on Apify gather public profiles, company pages, posts and job listings. Sales and recruiting teams use them for lead generation and account research.",
+        "Los scrapers de LinkedIn en Apify recopilan perfiles, páginas de empresa, publicaciones y ofertas de empleo públicas. Los equipos de ventas y selección los usan para generar leads e investigar cuentas."),
+    "X (Twitter) scrapers": (
+        "Apify scrapers for X (Twitter) collect public tweets, profiles, replies and search results, handy for social listening, trend tracking and audience research.",
+        "Los scrapers de X (Twitter) en Apify recogen tuits, perfiles, respuestas y resultados de búsqueda públicos, útiles para escucha social, seguimiento de tendencias e investigación de audiencias."),
+    "Facebook scrapers": (
+        "Facebook scrapers on Apify extract public pages, posts, groups, events and comments, often used to research local businesses, communities and competitors.",
+        "Los scrapers de Facebook en Apify extraen páginas, publicaciones, grupos, eventos y comentarios públicos, y se suelen usar para investigar negocios locales, comunidades y competencia."),
+    "Threads, Pinterest, Telegram and other networks": (
+        "Scrapers for Threads, Pinterest, Telegram and other social networks on Apify, for collecting public posts, pins and channel messages for content and trend research.",
+        "Scrapers de Threads, Pinterest, Telegram y otras redes sociales en Apify, para recoger publicaciones, pines y mensajes de canales públicos e investigar contenido y tendencias."),
+    "Reddit, forums and communities": (
+        "Reddit and forum scrapers on Apify collect public posts and comments from communities, useful for market research, finding pain points and social listening.",
+        "Los scrapers de Reddit y foros en Apify recogen publicaciones y comentarios públicos de comunidades, útiles para investigación de mercado, detectar problemas de los usuarios y escucha social."),
+    "Ad libraries and competitor ads": (
+        "Ad library scrapers on Apify pull public ads from the Meta Ad Library, Google Ads Transparency Center, TikTok and LinkedIn, so you can study competitors' creatives and offers.",
+        "Los scrapers de bibliotecas de anuncios en Apify sacan anuncios públicos de la biblioteca de anuncios de Meta, el centro de transparencia de Google Ads, TikTok y LinkedIn, para estudiar las creatividades y ofertas de la competencia."),
+    "Reviews and reputation": (
+        "Review scrapers on Apify collect public reviews and ratings from Google Maps, Trustpilot, Amazon, app stores and more, for reputation monitoring and customer research.",
+        "Los scrapers de reseñas en Apify recogen reseñas y valoraciones públicas de Google Maps, Trustpilot, Amazon, tiendas de apps y más, para monitorizar la reputación e investigar a los clientes."),
+    "Google Maps and local businesses": (
+        "Google Maps scrapers on Apify extract public business listings with names, addresses, phones, websites, ratings and reviews, a common source for local lead generation.",
+        "Los scrapers de Google Maps en Apify extraen fichas de negocios públicas con nombre, dirección, teléfono, web, valoraciones y reseñas, una fuente habitual para generar leads locales."),
+    "Leads, emails and contact enrichment": (
+        "Lead generation Actors on Apify find and enrich public business contacts such as emails, phones and company data, so you can build prospect lists for outreach.",
+        "Los Actors de generación de leads en Apify encuentran y enriquecen datos de contacto públicos de empresas, como correos, teléfonos y datos de compañía, para montar listas de prospectos."),
+    "SEO, SERP and keywords": (
+        "SEO scrapers on Apify collect Google search results (SERP), keyword ideas, rankings and backlink data, for keyword research, rank tracking and competitor SEO audits.",
+        "Los scrapers SEO en Apify recogen resultados de búsqueda de Google (SERP), ideas de palabras clave, rankings y datos de backlinks, para investigar keywords, seguir posiciones y auditar el SEO de la competencia."),
+    "AI search and AEO monitoring": (
+        "AI search scrapers on Apify capture answers from ChatGPT, Perplexity, Google AI Overviews and other AI engines, to monitor brand visibility in AI answers (AEO).",
+        "Los scrapers de búsqueda con IA en Apify capturan respuestas de ChatGPT, Perplexity, las AI Overviews de Google y otros motores de IA, para monitorizar la visibilidad de una marca en las respuestas de IA (AEO)."),
+    "Trends, hashtags and social listening": (
+        "Trend and social listening Actors on Apify track public hashtags, trending topics and brand mentions across social networks.",
+        "Los Actors de tendencias y escucha social en Apify siguen hashtags, temas del momento y menciones de marca públicos en redes sociales."),
+    "E-commerce, products and prices": (
+        "E-commerce scrapers on Apify extract public product data, prices, stock and reviews from Amazon, Shopify, AliExpress and other stores, for price monitoring and product research.",
+        "Los scrapers de e-commerce en Apify extraen datos de producto, precios, stock y reseñas públicos de Amazon, Shopify, AliExpress y otras tiendas, para vigilar precios e investigar productos."),
+    "Content, news and web crawling": (
+        "Web crawlers and news scrapers on Apify extract public articles, page content and metadata from websites, for content research and monitoring.",
+        "Los rastreadores web y scrapers de noticias en Apify extraen artículos, contenido de páginas y metadatos públicos de sitios web, para investigar y monitorizar contenido."),
+}
+
+
 def render(data, stats, today):
     ok = listed(data, stats, today)
     groups = [g for g in data["groups"] if any(a["group"] == g for a in ok)]
@@ -139,7 +196,10 @@ def render(data, stats, today):
             L.append(f"| {j['job']} | " + ", ".join(f"[{names[x]}]({link(x)})" for x in picks) + " |")
     L.append("")
     for g in groups:
-        L += [f"## {g}", "", "| Actor | What it does | Users (30 d) | Rating | Pricing |", "|---|---|---:|---:|---|"]
+        L += [f"## {g}", ""]
+        if g in GROUP_INTRO:
+            L += [GROUP_INTRO[g][0], ""]
+        L += ["| Actor | What it does | Users (30 d) | Rating | Pricing |", "|---|---|---:|---:|---|"]
         for a in [a for a in ok if a["group"] == g]:
             s = stats[a["id"]]
             L.append(f"| [{names[a['id']]}]({link(a['id'])})<br>`{a['id']}` | {cell(a['note'])} | {n(s['users30'])} | {rating(s)} | {s['pricing']} |")
@@ -185,6 +245,9 @@ def render(data, stats, today):
         "### How do I suggest an Actor?",
         "",
         "Open an issue with the Actor URL and the marketing job it does. It must pass the checks above. Affiliate links are ours only.",
+        "",        "### Which Apify Actors are best for Google Maps leads?",
+        "",
+        "See [Google Maps and local businesses](#google-maps-and-local-businesses) for Actors that extract public business listings (name, address, phone, website, rating), and [Leads, emails and contact enrichment](#leads-emails-and-contact-enrichment) for Actors that add contact data.",
         "",
         "## Use scraping responsibly",
         "",
@@ -232,7 +295,10 @@ def render_es(data, stats, today):
             L.append(f"| {j.get('job_es', j['job'])} | " + ", ".join(f"[{names[x]}]({link(x)})" for x in picks) + " |")
     L.append("")
     for g in groups:
-        L += [f"## {ges.get(g, g)}", "", "| Actor | Qué hace | Usuarios (30 d) | Nota | Precio |", "|---|---|---:|---:|---|"]
+        L += [f"## {ges.get(g, g)}", ""]
+        if g in GROUP_INTRO:
+            L += [GROUP_INTRO[g][1], ""]
+        L += ["| Actor | Qué hace | Usuarios (30 d) | Nota | Precio |", "|---|---|---:|---:|---|"]
         for a in [a for a in ok if a["group"] == g]:
             s = stats[a["id"]]
             L.append(f"| [{names[a['id']]}]({link(a['id'])})<br>`{a['id']}` | {cell(a.get('note_es') or a['note'])} | {n(s['users30'], '.')} | {rating(s).replace('.', ',', 1)} | {PRICING_ES.get(s['pricing'], s['pricing'])} |")
@@ -264,6 +330,10 @@ def render_es(data, stats, today):
         "### ¿Es legal hacer scraping?",
         "",
         "Depende de los datos, de los términos de cada web y de tu país. Saca solo datos públicos, respeta el RGPD y no uses contactos para spam. Esto no es asesoramiento legal.",
+        "",
+        "### ¿Qué Actors de Apify son mejores para sacar leads de Google Maps?",
+        "",
+        "Mira [Google Maps y negocios locales](#google-maps-y-negocios-locales), con Actors que extraen fichas de negocios públicas (nombre, dirección, teléfono, web, valoración), y [Leads, correos y enriquecimiento de contactos](#leads-correos-y-enriquecimiento-de-contactos) para los que añaden datos de contacto.",
         "",
         "## Familia Fluye",
         "",
@@ -300,7 +370,12 @@ def llms_txt(data, ok, stats, today):
          "Maintainer: fluyeporlaweb (https://x.com/fluyeporlaweb), which builds open-source marketing, AEO and organic distribution for AI brands and tools. Collaborations: fluyeporlaweb@gmail.com.",
          "License: MIT (%s/blob/main/LICENSE)." % base, "Repository: " + base, "Spanish version: %s/blob/main/README.es.md" % base,
          "Disclosure: Actor links carry the maintainers' Apify affiliate code (%s). It costs the reader nothing." % AFFILIATE, "",
-         "## Actors by group", ""]
+         "## Top 3 Actors by group (by users in the last 30 days)", ""]
+    for g in data["groups"]:
+        rows = [a for a in ok if a["group"] == g][:3]
+        if rows:
+            L.append("- %s: %s" % (g, ", ".join("https://apify.com/%s" % a["id"] for a in rows)))
+    L += ["", "## Actors by group", ""]
     for g in data["groups"]:
         rows = [a for a in ok if a["group"] == g]
         if not rows: continue

@@ -8,6 +8,26 @@ Repository: https://github.com/fluyeporlaweb/apify-marketing-actors
 Spanish version: https://github.com/fluyeporlaweb/apify-marketing-actors/blob/main/README.es.md
 Disclosure: Actor links carry the maintainers' Apify affiliate code (fpr=fplw). It costs the reader nothing.
 
+## Top 3 Actors by group (by users in the last 30 days)
+
+- Instagram scrapers: https://apify.com/apify/instagram-scraper, https://apify.com/apify/instagram-profile-scraper, https://apify.com/apify/instagram-reel-scraper
+- TikTok scrapers: https://apify.com/clockworks/tiktok-scraper, https://apify.com/clockworks/tiktok-profile-scraper, https://apify.com/clockworks/tiktok-comments-scraper
+- YouTube scrapers: https://apify.com/streamers/youtube-scraper, https://apify.com/johnvc/YoutubeTranscripts, https://apify.com/streamers/youtube-comments-scraper
+- LinkedIn scrapers: https://apify.com/harvestapi/linkedin-profile-scraper, https://apify.com/harvestapi/linkedin-profile-posts, https://apify.com/harvestapi/linkedin-post-search
+- X (Twitter) scrapers: https://apify.com/apidojo/tweet-scraper, https://apify.com/kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest, https://apify.com/xquik/x-tweet-scraper
+- Facebook scrapers: https://apify.com/apify/facebook-posts-scraper, https://apify.com/apify/facebook-pages-scraper, https://apify.com/apify/facebook-comments-scraper
+- Threads, Pinterest, Telegram and other networks: https://apify.com/futurizerush/meta-threads-scraper, https://apify.com/lergassy/threads-scraper, https://apify.com/automation-lab/pinterest-scraper
+- Reddit, forums and communities: https://apify.com/automation-lab/reddit-scraper, https://apify.com/trudax/reddit-scraper-lite, https://apify.com/harshmaur/reddit-scraper
+- Ad libraries and competitor ads: https://apify.com/apify/facebook-ads-scraper, https://apify.com/curious_coder/facebook-ads-library-scraper, https://apify.com/automation-lab/facebook-ads-library
+- Reviews and reputation: https://apify.com/compass/Google-Maps-Reviews-Scraper, https://apify.com/automation-lab/trustpilot, https://apify.com/maxcopell/tripadvisor-reviews
+- Google Maps and local businesses: https://apify.com/compass/crawler-google-places, https://apify.com/scraperlink/google-maps-scraper, https://apify.com/kaix/google-maps-places-scraper
+- Leads, emails and contact enrichment: https://apify.com/vdrmota/contact-info-scraper, https://apify.com/bounceverify/bounceverify-email-verifier, https://apify.com/akhil_rajesh/contact-details-scraper
+- SEO, SERP and keywords: https://apify.com/apify/google-search-scraper, https://apify.com/scraperlink/google-search-results-serp-scraper, https://apify.com/tri_angle/fast-similarweb-scraper
+- AI search and AEO monitoring: https://apify.com/apify/chatgpt-search-scraper, https://apify.com/apify/perplexity-search-scraper, https://apify.com/apify/google-ai-overviews-scraper
+- Trends, hashtags and social listening: https://apify.com/apify/google-trends-scraper, https://apify.com/data_xplorer/google-trends-fast-scraper
+- E-commerce, products and prices: https://apify.com/junglee/Amazon-crawler, https://apify.com/santamaria-automations/amazon-search-scraper, https://apify.com/caffein.dev/ebay-sold-listings
+- Content, news and web crawling: https://apify.com/apify/website-content-crawler, https://apify.com/data_xplorer/google-news-scraper-fast, https://apify.com/lhotanova/google-news-scraper
+
 ## Actors by group
 
 ### Instagram scrapers
