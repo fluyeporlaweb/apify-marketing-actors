@@ -55,6 +55,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 
 ## Instagram scrapers
 
+The best Apify scrapers for Instagram collect public posts, reels, profiles, comments, hashtags and follower lists without logging in. Use them for competitor research, influencer discovery and content analysis.
+
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
 | [Instagram Scraper](https://apify.com/apify/instagram-scraper?fpr=fplw)<br>`apify/instagram-scraper` | Posts, reels, profiles, places, hashtags and comments from Instagram URLs or searches. | 74,181 | 4.7 (606) | pay per event |
@@ -107,6 +109,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 
 ## TikTok scrapers
 
+Apify TikTok scrapers extract public videos, profiles, hashtags, sounds, comments and transcripts. Marketers use them to spot trends, study viral hooks and track creators.
+
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
 | [TikTok Scraper](https://apify.com/clockworks/tiktok-scraper?fpr=fplw)<br>`clockworks/tiktok-scraper` | Videos, profiles, hashtags and sounds from TikTok, with engagement metrics. | 39,280 | 4.8 (371) | pay per event |
@@ -142,6 +146,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 
 ## YouTube scrapers
 
+YouTube scrapers on Apify pull public video details, channel data, comments, subtitles and search results, useful for keyword research, content audits and competitor tracking.
+
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
 | [YouTube Scraper](https://apify.com/streamers/youtube-scraper?fpr=fplw)<br>`streamers/youtube-scraper` | Videos, channels, playlists and search results from YouTube, with stats. | 18,893 | 4.1 (198) | pay per event |
@@ -174,6 +180,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 [Back to top](#contents)
 
 ## LinkedIn scrapers
+
+LinkedIn scrapers on Apify gather public profiles, company pages, posts and job listings. Sales and recruiting teams use them for lead generation and account research.
 
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
@@ -225,6 +233,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 
 ## X (Twitter) scrapers
 
+Apify scrapers for X (Twitter) collect public tweets, profiles, replies and search results, handy for social listening, trend tracking and audience research.
+
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
 | [Twitter Scraper](https://apify.com/apidojo/tweet-scraper?fpr=fplw)<br>`apidojo/tweet-scraper` | Lightning-fast search, URL, list, and profile scraping, with customizable filters. | 11,553 | 3.8 (194) | pay per event |
@@ -246,6 +256,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 [Back to top](#contents)
 
 ## Facebook scrapers
+
+Facebook scrapers on Apify extract public pages, posts, groups, events and comments, often used to research local businesses, communities and competitors.
 
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
@@ -283,6 +295,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 
 ## Threads, Pinterest, Telegram and other networks
 
+Scrapers for Threads, Pinterest, Telegram and other social networks on Apify, for collecting public posts, pins and channel messages for content and trend research.
+
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
 | [Threads Scraper](https://apify.com/futurizerush/meta-threads-scraper?fpr=fplw)<br>`futurizerush/meta-threads-scraper` | Threads scraper for public posts and profiles: search posts by keyword or hashtag, collect an account's posts, replies or reposts, find accounts by keyword… | 2,058 | 4.2 (19) | pay per event |
@@ -315,6 +329,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 
 ## Reddit, forums and communities
 
+Reddit and forum scrapers on Apify collect public posts and comments from communities, useful for market research, finding pain points and social listening.
+
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
 | [Reddit Scraper](https://apify.com/automation-lab/reddit-scraper?fpr=fplw)<br>`automation-lab/reddit-scraper` | Scrape Reddit posts, comments, subreddits, user profiles and Reddit search results. | 7,802 | 4.7 (5) | pay per event |
@@ -339,6 +355,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 
 ## Ad libraries and competitor ads
 
+Ad library scrapers on Apify pull public ads from the Meta Ad Library, Google Ads Transparency Center, TikTok and LinkedIn, so you can study competitors' creatives and offers.
+
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
 | [Facebook Ads Library Scraper](https://apify.com/apify/facebook-ads-scraper?fpr=fplw)<br>`apify/facebook-ads-scraper` | Ads from the Meta Ad Library (Facebook, Instagram, more): creatives, copy, dates, reach estimates. | 11,849 | 4.0 (59) | pay per event |
@@ -361,6 +379,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 [Back to top](#contents)
 
 ## Reviews and reputation
+
+Review scrapers on Apify collect public reviews and ratings from Google Maps, Trustpilot, Amazon, app stores and more, for reputation monitoring and customer research.
 
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
@@ -391,6 +411,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 
 ## Google Maps and local businesses
 
+Google Maps scrapers on Apify extract public business listings with names, addresses, phones, websites, ratings and reviews, a common source for local lead generation.
+
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
 | [Google Maps Scraper](https://apify.com/compass/crawler-google-places?fpr=fplw)<br>`compass/crawler-google-places` | Businesses from Google Maps by search and area: name, address, phone, website, rating. | 49,900 | 4.7 (1823) | pay per event |
@@ -407,6 +429,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 [Back to top](#contents)
 
 ## Leads, emails and contact enrichment
+
+Lead generation Actors on Apify find and enrich public business contacts such as emails, phones and company data, so you can build prospect lists for outreach.
 
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
@@ -430,6 +454,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 
 ## SEO, SERP and keywords
 
+SEO scrapers on Apify collect Google search results (SERP), keyword ideas, rankings and backlink data, for keyword research, rank tracking and competitor SEO audits.
+
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
 | [Google Search Results Scraper](https://apify.com/apify/google-search-scraper?fpr=fplw)<br>`apify/google-search-scraper` | Google results by country and language: organic, paid, AI Overviews, People Also Ask and related queries. | 27,482 | 4.7 (219) | pay per event |
@@ -451,6 +477,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 
 ## AI search and AEO monitoring
 
+AI search scrapers on Apify capture answers from ChatGPT, Perplexity, Google AI Overviews and other AI engines, to monitor brand visibility in AI answers (AEO).
+
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
 | [ChatGPT Search Scraper](https://apify.com/apify/chatgpt-search-scraper?fpr=fplw)<br>`apify/chatgpt-search-scraper` | Runs prompts on ChatGPT search and returns the answer and its cited sources, to track who gets cited. | 413 | 3.7 (10) | pay per event |
@@ -464,6 +492,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 
 ## Trends, hashtags and social listening
 
+Trend and social listening Actors on Apify track public hashtags, trending topics and brand mentions across social networks.
+
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
 | [Google Trends Scraper](https://apify.com/apify/google-trends-scraper?fpr=fplw)<br>`apify/google-trends-scraper` | Google Trends interest over time and by region, related queries and topics. | 4,224 | 4.2 (33) | pay per event |
@@ -472,6 +502,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 [Back to top](#contents)
 
 ## E-commerce, products and prices
+
+E-commerce scrapers on Apify extract public product data, prices, stock and reviews from Amazon, Shopify, AliExpress and other stores, for price monitoring and product research.
 
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
@@ -505,6 +537,8 @@ Every number in the tables (users in the last 30 days, rating, pricing model) is
 [Back to top](#contents)
 
 ## Content, news and web crawling
+
+Web crawlers and news scrapers on Apify extract public articles, page content and metadata from websites, for content research and monitoring.
 
 | Actor | What it does | Users (30 d) | Rating | Pricing |
 |---|---|---:|---:|---|
@@ -556,6 +590,10 @@ It depends on the data, the site's terms and your country. See [Use scraping res
 ### How do I suggest an Actor?
 
 Open an issue with the Actor URL and the marketing job it does. It must pass the checks above. Affiliate links are ours only.
+
+### Which Apify Actors are best for Google Maps leads?
+
+See [Google Maps and local businesses](#google-maps-and-local-businesses) for Actors that extract public business listings (name, address, phone, website, rating), and [Leads, emails and contact enrichment](#leads-emails-and-contact-enrichment) for Actors that add contact data.
 
 ## Use scraping responsibly
 

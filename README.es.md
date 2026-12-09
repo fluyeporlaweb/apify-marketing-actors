@@ -49,6 +49,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 
 ## Scrapers de Instagram
 
+Los mejores scrapers de Instagram en Apify recogen publicaciones, reels, perfiles, comentarios, hashtags y listas de seguidores públicos sin iniciar sesión. Sirven para analizar a la competencia, encontrar influencers y estudiar contenido.
+
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
 | [Instagram Scraper](https://apify.com/apify/instagram-scraper?fpr=fplw)<br>`apify/instagram-scraper` | Publicaciones, reels, perfiles, lugares, hashtags y comentarios de Instagram a partir de URLs o búsquedas. | 74.181 | 4,7 (606) | por evento |
@@ -101,6 +103,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 
 ## Scrapers de TikTok
 
+Los scrapers de TikTok en Apify extraen vídeos, perfiles, hashtags, sonidos, comentarios y transcripciones públicas. En marketing se usan para detectar tendencias, estudiar ganchos virales y seguir a creadores.
+
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
 | [TikTok Scraper](https://apify.com/clockworks/tiktok-scraper?fpr=fplw)<br>`clockworks/tiktok-scraper` | Vídeos, perfiles, hashtags y sonidos de TikTok, con métricas de interacción. | 39.280 | 4,8 (371) | por evento |
@@ -136,6 +140,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 
 ## Scrapers de YouTube
 
+Los scrapers de YouTube en Apify sacan detalles de vídeos, datos de canales, comentarios, subtítulos y resultados de búsqueda públicos, útiles para investigar palabras clave, auditar contenido y vigilar a la competencia.
+
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
 | [YouTube Scraper](https://apify.com/streamers/youtube-scraper?fpr=fplw)<br>`streamers/youtube-scraper` | Vídeos, canales, listas de reproducción y resultados de búsqueda de YouTube, con sus estadísticas. | 18.893 | 4,1 (198) | por evento |
@@ -168,6 +174,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 [Volver arriba](#contenido)
 
 ## Scrapers de LinkedIn
+
+Los scrapers de LinkedIn en Apify recopilan perfiles, páginas de empresa, publicaciones y ofertas de empleo públicas. Los equipos de ventas y selección los usan para generar leads e investigar cuentas.
 
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
@@ -219,6 +227,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 
 ## Scrapers de X (Twitter)
 
+Los scrapers de X (Twitter) en Apify recogen tuits, perfiles, respuestas y resultados de búsqueda públicos, útiles para escucha social, seguimiento de tendencias e investigación de audiencias.
+
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
 | [Twitter Scraper](https://apify.com/apidojo/tweet-scraper?fpr=fplw)<br>`apidojo/tweet-scraper` | Extracción de publicaciones de X por búsqueda, URL, lista y perfil, con filtros configurables. | 11.553 | 3,8 (194) | por evento |
@@ -240,6 +250,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 [Volver arriba](#contenido)
 
 ## Scrapers de Facebook
+
+Los scrapers de Facebook en Apify extraen páginas, publicaciones, grupos, eventos y comentarios públicos, y se suelen usar para investigar negocios locales, comunidades y competencia.
 
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
@@ -277,6 +289,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 
 ## Threads, Pinterest, Telegram y otras redes
 
+Scrapers de Threads, Pinterest, Telegram y otras redes sociales en Apify, para recoger publicaciones, pines y mensajes de canales públicos e investigar contenido y tendencias.
+
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
 | [Threads Scraper](https://apify.com/futurizerush/meta-threads-scraper?fpr=fplw)<br>`futurizerush/meta-threads-scraper` | Escraper de Threads: busca publicaciones por palabra clave o hashtag, recopila publicaciones, respuestas o compartidos de una cuenta y encuentra cuentas. | 2.058 | 4,2 (19) | por evento |
@@ -309,6 +323,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 
 ## Reddit, foros y comunidades
 
+Los scrapers de Reddit y foros en Apify recogen publicaciones y comentarios públicos de comunidades, útiles para investigación de mercado, detectar problemas de los usuarios y escucha social.
+
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
 | [Reddit Scraper](https://apify.com/automation-lab/reddit-scraper?fpr=fplw)<br>`automation-lab/reddit-scraper` | Extrae publicaciones, comentarios, subreddits, perfiles de usuario y resultados de búsqueda de Reddit. | 7.802 | 4,7 (5) | por evento |
@@ -333,6 +349,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 
 ## Bibliotecas de anuncios y anuncios de la competencia
 
+Los scrapers de bibliotecas de anuncios en Apify sacan anuncios públicos de la biblioteca de anuncios de Meta, el centro de transparencia de Google Ads, TikTok y LinkedIn, para estudiar las creatividades y ofertas de la competencia.
+
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
 | [Facebook Ads Library Scraper](https://apify.com/apify/facebook-ads-scraper?fpr=fplw)<br>`apify/facebook-ads-scraper` | Anuncios de la Biblioteca de Anuncios de Meta (Facebook, Instagram y más): creatividades, textos, fechas y estimaciones de alcance. | 11.849 | 4,0 (59) | por evento |
@@ -355,6 +373,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 [Volver arriba](#contenido)
 
 ## Reseñas y reputación
+
+Los scrapers de reseñas en Apify recogen reseñas y valoraciones públicas de Google Maps, Trustpilot, Amazon, tiendas de apps y más, para monitorizar la reputación e investigar a los clientes.
 
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
@@ -385,6 +405,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 
 ## Google Maps y negocios locales
 
+Los scrapers de Google Maps en Apify extraen fichas de negocios públicas con nombre, dirección, teléfono, web, valoraciones y reseñas, una fuente habitual para generar leads locales.
+
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
 | [Google Maps Scraper](https://apify.com/compass/crawler-google-places?fpr=fplw)<br>`compass/crawler-google-places` | Negocios de Google Maps por búsqueda y zona: nombre, dirección, teléfono, web y valoración. | 49.900 | 4,7 (1823) | por evento |
@@ -401,6 +423,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 [Volver arriba](#contenido)
 
 ## Leads, correos y enriquecimiento de contactos
+
+Los Actors de generación de leads en Apify encuentran y enriquecen datos de contacto públicos de empresas, como correos, teléfonos y datos de compañía, para montar listas de prospectos.
 
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
@@ -424,6 +448,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 
 ## SEO, SERP y palabras clave
 
+Los scrapers SEO en Apify recogen resultados de búsqueda de Google (SERP), ideas de palabras clave, rankings y datos de backlinks, para investigar keywords, seguir posiciones y auditar el SEO de la competencia.
+
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
 | [Google Search Results Scraper](https://apify.com/apify/google-search-scraper?fpr=fplw)<br>`apify/google-search-scraper` | Resultados de Google por país e idioma: orgánicos, de pago, AI Overviews, People Also Ask y consultas relacionadas. | 27.482 | 4,7 (219) | por evento |
@@ -445,6 +471,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 
 ## Búsqueda con IA y monitorización AEO
 
+Los scrapers de búsqueda con IA en Apify capturan respuestas de ChatGPT, Perplexity, las AI Overviews de Google y otros motores de IA, para monitorizar la visibilidad de una marca en las respuestas de IA (AEO).
+
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
 | [ChatGPT Search Scraper](https://apify.com/apify/chatgpt-search-scraper?fpr=fplw)<br>`apify/chatgpt-search-scraper` | Ejecuta prompts en la búsqueda de ChatGPT y devuelve la respuesta y sus fuentes citadas, para seguir quién es citado. | 413 | 3,7 (10) | por evento |
@@ -458,6 +486,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 
 ## Tendencias, hashtags y escucha social
 
+Los Actors de tendencias y escucha social en Apify siguen hashtags, temas del momento y menciones de marca públicos en redes sociales.
+
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
 | [Google Trends Scraper](https://apify.com/apify/google-trends-scraper?fpr=fplw)<br>`apify/google-trends-scraper` | Interés de Google Trends a lo largo del tiempo y por región, con consultas y temas relacionados. | 4.224 | 4,2 (33) | por evento |
@@ -466,6 +496,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 [Volver arriba](#contenido)
 
 ## E-commerce, productos y precios
+
+Los scrapers de e-commerce en Apify extraen datos de producto, precios, stock y reseñas públicos de Amazon, Shopify, AliExpress y otras tiendas, para vigilar precios e investigar productos.
 
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
@@ -499,6 +531,8 @@ Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen d
 [Volver arriba](#contenido)
 
 ## Contenido, noticias y rastreo web
+
+Los rastreadores web y scrapers de noticias en Apify extraen artículos, contenido de páginas y metadatos públicos de sitios web, para investigar y monitorizar contenido.
 
 | Actor | Qué hace | Usuarios (30 d) | Nota | Precio |
 |---|---|---:|---:|---|
@@ -536,6 +570,10 @@ La mayoría cobra por resultado o por evento, más el uso de plataforma; algunos
 ### ¿Es legal hacer scraping?
 
 Depende de los datos, de los términos de cada web y de tu país. Saca solo datos públicos, respeta el RGPD y no uses contactos para spam. Esto no es asesoramiento legal.
+
+### ¿Qué Actors de Apify son mejores para sacar leads de Google Maps?
+
+Mira [Google Maps y negocios locales](#google-maps-y-negocios-locales), con Actors que extraen fichas de negocios públicas (nombre, dirección, teléfono, web, valoración), y [Leads, correos y enriquecimiento de contactos](#leads-correos-y-enriquecimiento-de-contactos) para los que añaden datos de contacto.
 
 ## Familia Fluye
 
