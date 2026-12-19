@@ -1,34 +1,62 @@
-# Last run: 2026-12-08
+# Last run: 2026-12-19
 
-## Not listed today (19)
-- `sian.agency/best-tiktok-ai-transcript-extractor`: users 30d 91 < 100
-- `scrape-creators/best-tiktok-video-scraper`: not updated for 95 days
-- `api-ninja/tiktok-video-downloader`: users 30d 94 < 100
-- `grow_media/youtube-channel-scraper`: users 30d 98 < 100
-- `thenetaji/youtube-video-downloader`: users 30d 96 < 100
-- `anchor/linkedin-profile-enrichment`: not updated for 93 days
-- `scraping_solutions/linkedin-posts-engagers-likers-and-commenters-no-cookies`: reviews 2 < 3 and users 30d 454 < 500
-- `boneswill/leads-generator`: users 30d 87 < 100
-- `whoareyouanas/facebook-group-scraper`: users 30d 95 < 100
-- `truefetch/telegram-channel-message`: users 30d 97 < 100; rating 3.11 < 3.5
+## Not listed today (35)
+- `coderx/instagram-followers-following-scraper-no-cookies-login`: users 30d 86 < 100
+- `afanasenko/instagram-reel-script-extractor`: reviews 0 < 3 and users 30d 438 < 500
+- `clockworks/tiktok-explore-scraper`: users 30d 96 < 100
+- `sian.agency/best-tiktok-ai-transcript-extractor`: users 30d 68 < 100
+- `scrape-creators/best-tiktok-video-scraper`: not updated for 106 days
+- `api-ninja/tiktok-video-downloader`: users 30d 97 < 100
+- `pratikdani/tiktok-shop-scraper`: users 30d 72 < 100
+- `exporter24/youtube-email-bulk-scraper`: users 30d 91 < 100
+- `grow_media/youtube-channel-scraper`: users 30d 86 < 100
+- `thenetaji/youtube-video-downloader`: users 30d 93 < 100
+- `anchor/linkedin-profile-enrichment`: not updated for 104 days
+- `scraping_solutions/linkedin-posts-engagers-likers-and-commenters-no-cookies`: reviews 2 < 3 and users 30d 398 < 500
+- `oday/mawsool-email-linkedin-lookup`: Store notice: UNDER_MAINTENANCE
+- `bestscrapers/linkedin-open-profile-status`: reviews 1 < 3 and users 30d 403 < 500
+- `boneswill/leads-generator`: users 30d 81 < 100
+- `kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest`: deprecated; Store notice: UNDER_MAINTENANCE
+- `kaitoeasyapi/premium-x-follower-scraper-following-data`: deprecated; Store notice: UNDER_MAINTENANCE
+- `scraper_one/x-profile-posts-scraper`: Store notice: UNDER_MAINTENANCE
+- `whoareyouanas/facebook-group-scraper`: users 30d 84 < 100
+- `apify/facebook-url-to-id`: users 30d 77 < 100
+- `futurizerush/threads-user-posts-scraper`: users 30d 98 < 100
+- `muhammetakkurtt/truth-social-scraper`: users 30d 89 < 100
+- `themineworks/threads-scraper`: users 30d 85 < 100
+- `truefetch/telegram-channel-message`: users 30d 95 < 100; rating 3.11 < 3.5
+- `clearpath/reddit-post-comments-bulk-scraper`: reviews 0 < 3 and users 30d 497 < 500
+- `solidcode/reddit-scraper`: users 30d 69 < 100
+- `harshmaur/reddit-search-scraper`: users 30d 91 < 100
 - `clearpath/shopify-store-leads`: rating 3.32 < 3.5
-- `zen-studio/taobao-detail-scraper`: reviews 2 < 3 and users 30d 455 < 500
-- `web_wanderer/google-reviews-scraper`: not updated for 95 days
-- `johnvc/apple-app-store-reviews-api`: users 30d 88 < 100
-- `microworlds/crawler-google-places`: users 30d 83 < 100
-- `clearpath/sahibinden-scraper-pro`: users 30d 88 < 100
-- `disarming_screw-owner/1-2-000-leads-apollo-scraper-replacement-b2b-b2c-leads`: users 30d 99 < 100
-- `apify/microsoft-copilot-search-scraper`: users 30d 99 < 100
-- `crawleast/1688-image-search-scraper`: reviews 1 < 3 and users 30d 482 < 500
+- `johnvc/apple-app-store-reviews-api`: users 30d 65 < 100
+- `microworlds/crawler-google-places`: users 30d 67 < 100
+- `thenetaji/website-email-scraper`: users 30d 62 < 100
+- `clearpath/sahibinden-scraper-pro`: users 30d 94 < 100
+- `disarming_screw-owner/1-2-000-leads-apollo-scraper-replacement-b2b-b2c-leads`: users 30d 78 < 100
+- `automly/amazon-products-scraper---fast-efficient-with-sales-data`: reviews 2 < 3 and users 30d 490 < 500
+- `lukaskrivka/article-extractor-smart`: users 30d 96 < 100
 
 ## Big changes since the last run
 
-- `apimaestro/linkedin-batch-profile-posts-scraper`: rating 4.61 to 4.98
-- `apimaestro/linkedin-profile-detail`: rating 4.71 to 4.10
-- `apimaestro/linkedin-company-posts`: rating 4.99 to 4.33
-- `vero-api/whatsapp-scraper`: rating 4.13 to 4.79
-- `lergassy/threads-search-scraper`: users 30d 157 to 245
-- `clearpath/shopify-store-leads`: rating 4.39 to 3.32
-- `kaix/google-maps-places-scraper`: users 30d 1,227 to 2,349
-- `checkthatphone/phone-validator`: users 30d 185 to 328
-- `xtracto/shopee-scraper`: rating 4.08 to 4.88
+- `apify/instagram-profile-scraper`: rating 4.75 to 4.39
+- `apify/instagram-tagged-scraper`: rating 5.00 to 4.17
+- `invideoiq/video-transcriber`: rating 4.27 to 4.60
+- `steadyfetch/instagram-reel-transcript-scraper`: rating 5.00 to 4.60
+- `memo23/apify-instagram-comments-scraper`: users 30d 158 to 250
+- `tubetext/instagram-reels-transcript`: users 30d 1,594 to 2,425
+- `lemur/tiktok-shop-creators`: users 30d 118 to 191
+- `pratikdani/tiktok-shop-scraper`: users 30d 193 to 72
+- `k1ra/social-media-followers-scraper`: users 30d 116 to 288
+- `apify/facebook-url-to-id`: users 30d 379 to 77
+- `memo23/facebook-search-groups-scraper`: users 30d 413 to 622
+- `lergassy/threads-search-scraper`: users 30d 245 to 483
+- `red_crawler/reddit-search`: users 30d 229 to 357
+- `curious_coder/facebook-ads-library-scraper`: rating 4.80 to 3.88
+- `zen-studio/taobao-detail-scraper`: users 30d 455 to 1,053
+- `thenetaji/website-email-scraper`: users 30d 126 to 62
+- `akhil_rajesh/contact-details-scraper`: users 30d 745 to 1,488
+- `tri_angle/similarweb-scraper`: users 30d 590 to 960
+- `igolaizola/google-search-scraper-ppe`: users 30d 419 to 634
+- `gio21/shopee-scraper`: users 30d 469 to 754
+- `piotrv1001/aliexpress-product-details-scraper`: users 30d 544 to 832
