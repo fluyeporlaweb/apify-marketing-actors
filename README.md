@@ -6,6 +6,8 @@
 
 English · [Español](README.es.md)
 
+> Part of fluyeporlaweb, a curated directory of AI tools, open-source repositories, and agents: explore [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github) or [submit your project](https://fluyeporlaweb.com/enviar/?src=github).
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Stars](https://img.shields.io/github/stars/fluyeporlaweb/apify-marketing-actors?style=flat)](https://github.com/fluyeporlaweb/apify-marketing-actors/stargazers)
 [![Checked daily](https://img.shields.io/badge/checked-daily-brightgreen.svg)](data/last-run.md)

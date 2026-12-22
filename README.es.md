@@ -6,6 +6,8 @@
 
 [English](README.md) · Español
 
+> Parte de fluyeporlaweb, un directorio curado de herramientas IA, repos open source y agentes: explora [fluyeporlaweb.com](https://fluyeporlaweb.com/?src=github) o [envía tu proyecto](https://fluyeporlaweb.com/enviar/?src=github).
+
 > **Aviso.** Los enlaces a los Actors llevan nuestro código de afiliado de Apify (`fpr=fplw`). A ti no te cuesta nada y Apify nos paga una comisión si te haces cliente de pago. El plan gratis de Apify incluye crédito cada mes para probar casi todos los Actors. [Empieza gratis en Apify](https://fluyeporlaweb.com/go/apify/?p=gh-apify-marketing-actors).
 
 Las cifras de las tablas (usuarios en 30 días, nota y modelo de precio) salen de la API pública de la Apify Store, no se escriben a mano. Lo mantiene [fluyeporlaweb](https://fluyeporlaweb.com/?src=github).
