@@ -587,3 +587,5 @@ Mira [Google Maps y negocios locales](#google-maps-y-negocios-locales), con Acto
 | [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) | Webs útiles y gratis que funcionan en el navegador |
 
 Las novedades, en [X](https://x.com/fluyeporlaweb) y en nuestro canal de [Telegram](https://t.me/fluyeporlaweb). Colaboraciones: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).
+
+Recursos relacionados: [herramientas y Actors de Apify revisados](https://fluyeporlaweb.com/apify/?src=github) y [guías de automatización de marketing](https://fluyeporlaweb.com/automatizacion/?src=github) en fluyeporlaweb.com.

@@ -261,7 +261,7 @@ def render(data, stats, today):
         "|---|---|",
     ]
     L += [f"| [{r}]({u}) | {en} |" for r, u, en, _ in FAMILY]
-    L += ["", "Follow the new additions on [X](https://x.com/fluyeporlaweb) and, in Spanish, on [Telegram](https://t.me/fluyeporlaweb). Collaborations: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).",
+    L += ["", "Follow the new additions on [X](https://x.com/fluyeporlaweb) and, in Spanish, on [Telegram](https://t.me/fluyeporlaweb). Collaborations: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).", "", "Related resources: [Apify tools and Actors reviewed](https://fluyeporlaweb.com/apify/?src=github) and [marketing automation guides](https://fluyeporlaweb.com/automatizacion/?src=github) on fluyeporlaweb.com.",
           "", "## License", "", "[MIT](LICENSE) © fluyeporlaweb. Apify and the Actor names belong to their owners.", ""]
     return "\n".join(L), ok
 
@@ -345,7 +345,7 @@ def render_es(data, stats, today):
         "|---|---|",
     ]
     L += [f"| [{r}]({u}) | {es} |" for r, u, _, es in FAMILY]
-    L += ["", "Las novedades, en [X](https://x.com/fluyeporlaweb) y en nuestro canal de [Telegram](https://t.me/fluyeporlaweb). Colaboraciones: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).", ""]
+    L += ["", "Las novedades, en [X](https://x.com/fluyeporlaweb) y en nuestro canal de [Telegram](https://t.me/fluyeporlaweb). Colaboraciones: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).", "", "Recursos relacionados: [herramientas y Actors de Apify revisados](https://fluyeporlaweb.com/apify/?src=github) y [guías de automatización de marketing](https://fluyeporlaweb.com/automatizacion/?src=github) en fluyeporlaweb.com.", ""]
     return "\n".join(L)
 
 

@@ -612,6 +612,8 @@ Scrape only public data, respect the terms of the sites you collect from and the
 
 Follow the new additions on [X](https://x.com/fluyeporlaweb) and, in Spanish, on [Telegram](https://t.me/fluyeporlaweb). Collaborations: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com).
 
+Related resources: [Apify tools and Actors reviewed](https://fluyeporlaweb.com/apify/?src=github) and [marketing automation guides](https://fluyeporlaweb.com/automatizacion/?src=github) on fluyeporlaweb.com.
+
 ## License
 
 [MIT](LICENSE) © fluyeporlaweb. Apify and the Actor names belong to their owners.
